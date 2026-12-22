@@ -1,0 +1,126 @@
+{
+  "meta": {
+    "run": "ham_effb0_colab",
+    "source": "ham10000",
+    "target": "pad_ufes_20",
+    "split": "test",
+    "n": 333,
+    "classes": [
+      "nevus",
+      "benign_keratosis",
+      "actinic_keratosis",
+      "basal_cell_carcinoma",
+      "squamous_cell_carcinoma",
+      "melanoma",
+      "vascular",
+      "dermatofibroma"
+    ],
+    "floor_fraction": 0.001,
+    "note": "re-weighting fixes class-mix shift only; the rest is appearance shift"
+  },
+  "priors": {
+    "source_train": {
+      "nevus": 0.664,
+      "benign_keratosis": 0.1175,
+      "actinic_keratosis": 0.013,
+      "basal_cell_carcinoma": 0.052,
+      "squamous_cell_carcinoma": 0.0186,
+      "melanoma": 0.1068,
+      "vascular": 0.0145,
+      "dermatofibroma": 0.0137
+    },
+    "target_train_known": {
+      "nevus": 0.1014,
+      "benign_keratosis": 0.0989,
+      "actinic_keratosis": 0.3228,
+      "basal_cell_carcinoma": 0.368,
+      "squamous_cell_carcinoma": 0.0833,
+      "melanoma": 0.0253,
+      "vascular": 0.0001,
+      "dermatofibroma": 0.0001
+    },
+    "target_em_estimate": {
+      "nevus": 0.0001,
+      "benign_keratosis": 0.0001,
+      "actinic_keratosis": 0.5614,
+      "basal_cell_carcinoma": 0.0244,
+      "squamous_cell_carcinoma": 0.0001,
+      "melanoma": 0.0001,
+      "vascular": 0.0863,
+      "dermatofibroma": 0.3279
+    },
+    "target_test_true": {
+      "nevus": 0.1081,
+      "benign_keratosis": 0.1141,
+      "actinic_keratosis": 0.2883,
+      "basal_cell_carcinoma": 0.3994,
+      "squamous_cell_carcinoma": 0.0781,
+      "melanoma": 0.012,
+      "vascular": 0.0,
+      "dermatofibroma": 0.0
+    }
+  },
+  "none": {
+    "accuracy": 0.45045045045045046,
+    "accuracy_ci95": [
+      0.3964,
+      0.5045
+    ],
+    "macro_f1": 0.3800964909110622,
+    "macro_f1_ci95": [
+      0.3333,
+      0.4258
+    ],
+    "malignant_recall": 0.50920245398773,
+    "malignant_support": 163,
+    "predicted_share": {
+      "benign": 0.5826,
+      "indeterminate": 0.0661,
+      "malignant": 0.3514
+    }
+  },
+  "known_priors": {
+    "accuracy": 0.3933933933933934,
+    "accuracy_ci95": [
+      0.3423,
+      0.4444
+    ],
+    "macro_f1": 0.29693555568461194,
+    "macro_f1_ci95": [
+      0.2619,
+      0.3324
+    ],
+    "malignant_recall": 0.36809815950920244,
+    "malignant_support": 163,
+    "predicted_share": {
+      "benign": 0.0,
+      "indeterminate": 0.7177,
+      "malignant": 0.2823
+    }
+  },
+  "em_priors": {
+    "accuracy": 0.23123123123123124,
+    "accuracy_ci95": [
+      0.1862,
+      0.2763
+    ],
+    "macro_f1": 0.19883868075552877,
+    "macro_f1_ci95": [
+      0.1622,
+      0.2349
+    ],
+    "malignant_recall": 0.006134969325153374,
+    "malignant_support": 163,
+    "predicted_share": {
+      "benign": 0.3814,
+      "indeterminate": 0.6156,
+      "malignant": 0.003
+    }
+  },
+  "recovered": {
+    "accuracy_gain_known": -0.0571,
+    "accuracy_gain_em": -0.2192,
+    "macro_f1_gain_known": -0.0832,
+    "macro_f1_gain_em": -0.1813
+  }
+}

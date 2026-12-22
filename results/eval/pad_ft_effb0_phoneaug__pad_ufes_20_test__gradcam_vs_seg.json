@@ -1,0 +1,35 @@
+{
+  "meta": {
+    "run": "pad_ft_effb0_phoneaug",
+    "split": "test",
+    "n_used": 309,
+    "n_skipped_mask_empty_or_whole_frame": 24,
+    "reference": "HAM10000-trained segmenter masks (proxy, not ground truth)"
+  },
+  "energy_in_mask": {
+    "mean": 0.4501,
+    "ci95": [
+      0.4214,
+      0.4777
+    ]
+  },
+  "mask_area_share": {
+    "mean": 0.2905
+  },
+  "energy_minus_area": {
+    "mean": 0.1596,
+    "ci95": [
+      0.1386,
+      0.1799
+    ],
+    "share_images_above_area": 0.7767
+  },
+  "iou_half_peak": {
+    "mean": 0.2885,
+    "ci95": [
+      0.2663,
+      0.3095
+    ]
+  },
+  "pointing_game": 0.7896
+}

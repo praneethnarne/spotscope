@@ -1,0 +1,36 @@
+initialised from results/runs/ham_effb0_colab/best.pt
+run pad_fusion_effb0 on cpu
+  train 1657  val 308  classes ['nevus', 'benign_keratosis', 'actinic_keratosis', 'basal_cell_carcinoma', 'squamous_cell_carcinoma', 'melanoma', 'vascular', 'dermatofibroma']
+--resume given but no last.pt found; starting fresh
+stage 1: frozen backbone, head only
+  [head] epoch  1/2  loss 1.8781  val_acc 0.4188  val_macroF1 0.3752  (177s)
+  [head] epoch  2/2  loss 1.5440  val_acc 0.4773  val_macroF1 0.3958  (176s)
+stage 2: full fine-tune
+  [full] epoch  1/15  loss 1.3522  val_acc 0.6104  val_macroF1 0.5421  (198s)
+  [full] epoch  2/15  loss 1.1584  val_acc 0.6461  val_macroF1 0.5873  (200s)
+  [full] epoch  3/15  loss 1.0450  val_acc 0.6948  val_macroF1 0.6289  (200s)
+  [full] epoch  4/15  loss 0.9557  val_acc 0.6688  val_macroF1 0.5988  (205s)
+  [full] epoch  5/15  loss 0.8859  val_acc 0.6948  val_macroF1 0.6199  (206s)
+  [full] epoch  6/15  loss 0.8401  val_acc 0.7045  val_macroF1 0.6199  (200s)
+  [full] epoch  7/15  loss 0.8257  val_acc 0.7143  val_macroF1 0.6232  (202s)
+  [full] epoch  8/15  loss 0.8027  val_acc 0.7110  val_macroF1 0.6219  (201s)
+  [full] no improvement for 5 epochs, stopping
+
+best: stage=full epoch=3 val macro F1=0.6289
+class                      prec  recall     f1  support
+-------------------------------------------------------
+nevus                     0.714   0.750  0.732       40
+benign_keratosis          0.649   0.727  0.686       33
+actinic_keratosis         0.844   0.818  0.831       99
+basal_cell_carcinoma      0.810   0.627  0.707      102
+squamous_cell_carcinoma   0.237   0.321  0.273       28  <- low support
+melanoma                  0.375   1.000  0.545        6  <- low support
+vascular                  0.000   0.000  0.000        0
+dermatofibroma            0.000   0.000  0.000        0
+-------------------------------------------------------
+accuracy                                0.695      308
+macro f1                                0.629
+weighted f1                             0.705
+
+artifacts in results/runs/pad_fusion_effb0/
+TRAIN_DONE

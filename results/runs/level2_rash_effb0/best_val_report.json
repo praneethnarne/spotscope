@@ -1,0 +1,210 @@
+{
+  "macro_f1": 0.252626685120349,
+  "stage": "full",
+  "epoch": 8,
+  "report": {
+    "accuracy": 0.24879227053140096,
+    "macro_precision": 0.265701737836042,
+    "macro_recall": 0.33769882894882897,
+    "macro_f1": 0.252626685120349,
+    "weighted_recall": 0.24879227053140096,
+    "weighted_f1": 0.2596661651219538,
+    "n": 414,
+    "per_class": {
+      "Eczema": {
+        "precision": 0.5609756097560976,
+        "recall": 0.1597222222222222,
+        "f1": 0.24864864864864866,
+        "support": 144
+      },
+      "Allergic Contact Dermatitis": {
+        "precision": 0.37777777777777777,
+        "recall": 0.20238095238095238,
+        "f1": 0.26356589147286824,
+        "support": 84
+      },
+      "Urticaria": {
+        "precision": 0.2631578947368421,
+        "recall": 0.15384615384615385,
+        "f1": 0.1941747572815534,
+        "support": 65
+      },
+      "Psoriasis": {
+        "precision": 0.21311475409836064,
+        "recall": 0.4642857142857143,
+        "f1": 0.29213483146067415,
+        "support": 28
+      },
+      "Drug Rash": {
+        "precision": 0.3181818181818182,
+        "recall": 0.3181818181818182,
+        "f1": 0.3181818181818182,
+        "support": 22
+      },
+      "Acne": {
+        "precision": 0.5333333333333333,
+        "recall": 0.7619047619047619,
+        "f1": 0.6274509803921569,
+        "support": 21
+      },
+      "Pigmented purpuric eruption": {
+        "precision": 0.19047619047619047,
+        "recall": 0.4,
+        "f1": 0.25806451612903225,
+        "support": 20
+      },
+      "Acute dermatitis, NOS": {
+        "precision": 0.044444444444444446,
+        "recall": 0.3333333333333333,
+        "f1": 0.0784313725490196,
+        "support": 6
+      },
+      "CD - Contact dermatitis": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 12
+      },
+      "Pityriasis rosea": {
+        "precision": 0.15555555555555556,
+        "recall": 0.5833333333333334,
+        "f1": 0.2456140350877193,
+        "support": 12
+      }
+    },
+    "confusion_matrix": [
+      [
+        23,
+        17,
+        13,
+        20,
+        6,
+        1,
+        19,
+        19,
+        19,
+        7
+      ],
+      [
+        6,
+        17,
+        7,
+        16,
+        1,
+        4,
+        9,
+        5,
+        13,
+        6
+      ],
+      [
+        2,
+        5,
+        10,
+        4,
+        4,
+        4,
+        0,
+        14,
+        9,
+        13
+      ],
+      [
+        2,
+        1,
+        2,
+        13,
+        1,
+        0,
+        3,
+        0,
+        2,
+        4
+      ],
+      [
+        2,
+        0,
+        3,
+        1,
+        7,
+        3,
+        0,
+        2,
+        0,
+        4
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        16,
+        1,
+        1,
+        0,
+        2
+      ],
+      [
+        3,
+        3,
+        1,
+        1,
+        0,
+        0,
+        8,
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        2,
+        0,
+        4,
+        1,
+        1,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        0,
+        1,
+        1,
+        0,
+        0,
+        7
+      ]
+    ],
+    "class_names": [
+      "Eczema",
+      "Allergic Contact Dermatitis",
+      "Urticaria",
+      "Psoriasis",
+      "Drug Rash",
+      "Acne",
+      "Pigmented purpuric eruption",
+      "Acute dermatitis, NOS",
+      "CD - Contact dermatitis",
+      "Pityriasis rosea"
+    ]
+  }
+}

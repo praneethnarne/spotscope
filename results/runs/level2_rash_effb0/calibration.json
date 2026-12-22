@@ -1,0 +1,29 @@
+{
+  "run": "level2_rash_effb0",
+  "task": "level2",
+  "temperature": 1.1753,
+  "fitted_on": "val",
+  "target_accuracy_on_answered": 0.8,
+  "threshold": 0.67,
+  "threshold_meets_target_on_val": true,
+  "ece": {
+    "before": {
+      "test": 0.1041
+    },
+    "after": {
+      "test": 0.0926
+    }
+  },
+  "val": {
+    "coverage": 0.03140096618357488,
+    "accuracy_on_answered": 0.8461538461538461,
+    "accuracy_if_always_answering": 0.24879227053140096,
+    "n": 414
+  },
+  "test": {
+    "coverage": 0.03140096618357488,
+    "accuracy_on_answered": 0.38461538461538464,
+    "accuracy_if_always_answering": 0.26570048309178745,
+    "n": 414
+  }
+}

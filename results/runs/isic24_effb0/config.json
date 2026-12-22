@@ -1,0 +1,49 @@
+{
+  "collection": "isic2024",
+  "target": "triage",
+  "level2_group": null,
+  "arch": "efficientnet_b0",
+  "epochs_head": 1,
+  "epochs_full": 10,
+  "batch_size": 32,
+  "lr_head": 0.001,
+  "lr_full": 0.0001,
+  "weight_decay": 0.0001,
+  "weighting": "sqrt",
+  "label_smoothing": 0.05,
+  "workers": 0,
+  "patience": 3,
+  "seed": 42,
+  "benign_per_epoch": 40000,
+  "distill_from": null,
+  "distill_arch": "efficientnet_b0",
+  "distill_alpha": 0.5,
+  "distill_temp": 2.0,
+  "image_size": 224,
+  "run_name": "isic24_effb0",
+  "init_from": null,
+  "source_weights": null,
+  "phone_aug": false,
+  "fusion": false,
+  "resume": true,
+  "run_id": "isic24_effb0",
+  "device": "cpu",
+  "class_names": [
+    "benign",
+    "indeterminate",
+    "malignant"
+  ],
+  "n_train": 281046,
+  "n_val": 62393,
+  "sources": null,
+  "class_counts": {
+    "benign": 280691,
+    "indeterminate": 84,
+    "malignant": 271
+  },
+  "class_weights": [
+    0.5777,
+    33.3955,
+    18.5927
+  ]
+}

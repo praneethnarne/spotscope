@@ -1,0 +1,153 @@
+{
+  "run": "pad_ft_effb2_phoneaug",
+  "collection": "pad_ufes_20",
+  "temperature": 0.8301,
+  "fitted_on": "val",
+  "target_malignant_caught_or_referred": 0.9,
+  "ece_triage": {
+    "before": {
+      "val": 0.0602,
+      "test": 0.0552
+    },
+    "after": {
+      "val": 0.0644,
+      "test": 0.039
+    }
+  },
+  "reliability_test": {
+    "before": [
+      {
+        "lo": 0.3,
+        "hi": 0.4,
+        "n": 4,
+        "mean_confidence": 0.3915,
+        "accuracy": 0.25
+      },
+      {
+        "lo": 0.4,
+        "hi": 0.5,
+        "n": 13,
+        "mean_confidence": 0.4677,
+        "accuracy": 0.3077
+      },
+      {
+        "lo": 0.5,
+        "hi": 0.6,
+        "n": 38,
+        "mean_confidence": 0.5457,
+        "accuracy": 0.5789
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.7,
+        "n": 51,
+        "mean_confidence": 0.6497,
+        "accuracy": 0.7255
+      },
+      {
+        "lo": 0.7,
+        "hi": 0.8,
+        "n": 33,
+        "mean_confidence": 0.7556,
+        "accuracy": 0.8182
+      },
+      {
+        "lo": 0.8,
+        "hi": 0.9,
+        "n": 67,
+        "mean_confidence": 0.8515,
+        "accuracy": 0.9552
+      },
+      {
+        "lo": 0.9,
+        "hi": 1.0,
+        "n": 127,
+        "mean_confidence": 0.9561,
+        "accuracy": 0.9685
+      }
+    ],
+    "after": [
+      {
+        "lo": 0.3,
+        "hi": 0.4,
+        "n": 2,
+        "mean_confidence": 0.3804,
+        "accuracy": 0.0
+      },
+      {
+        "lo": 0.4,
+        "hi": 0.5,
+        "n": 10,
+        "mean_confidence": 0.4614,
+        "accuracy": 0.2
+      },
+      {
+        "lo": 0.5,
+        "hi": 0.6,
+        "n": 30,
+        "mean_confidence": 0.5435,
+        "accuracy": 0.4667
+      },
+      {
+        "lo": 0.6,
+        "hi": 0.7,
+        "n": 36,
+        "mean_confidence": 0.6467,
+        "accuracy": 0.75
+      },
+      {
+        "lo": 0.7,
+        "hi": 0.8,
+        "n": 41,
+        "mean_confidence": 0.7446,
+        "accuracy": 0.7317
+      },
+      {
+        "lo": 0.8,
+        "hi": 0.9,
+        "n": 50,
+        "mean_confidence": 0.8554,
+        "accuracy": 0.88
+      },
+      {
+        "lo": 0.9,
+        "hi": 1.0,
+        "n": 164,
+        "mean_confidence": 0.9645,
+        "accuracy": 0.9756
+      }
+    ]
+  },
+  "threshold": 0.73,
+  "threshold_meets_target_on_val": true,
+  "val": {
+    "coverage": 0.7305194805194806,
+    "accuracy_on_answered": 0.8977777777777778,
+    "malignant_caught_or_referred": 0.9044117647058824,
+    "malignant_recall_if_always_answering": 0.8676470588235294,
+    "n": 308,
+    "n_malignant": 136
+  },
+  "test": {
+    "coverage": 0.7057057057057057,
+    "accuracy_on_answered": 0.9404255319148936,
+    "malignant_caught_or_referred": 0.9815950920245399,
+    "malignant_recall_if_always_answering": 0.8957055214723927,
+    "n": 333,
+    "n_malignant": 163
+  },
+  "test_ci95": {
+    "coverage": [
+      0.6547,
+      0.7538
+    ],
+    "malignant_caught_or_referred": [
+      0.9578,
+      1.0
+    ],
+    "accuracy_on_answered": [
+      0.9083,
+      0.9703
+    ]
+  }
+}

@@ -1,0 +1,577 @@
+{
+  "meta": {
+    "source": "SCIN rater labels in data/scin/manifest.json",
+    "split_unit": "case",
+    "images": 6518,
+    "cases": 3061
+  },
+  "by_group_and_split": {
+    "(no group)|all": {
+      "images": 636,
+      "fitzpatrick": {
+        "FST1": 28,
+        "FST2": 188,
+        "FST3": 166,
+        "FST4": 116,
+        "FST5": 76,
+        "FST6": 10,
+        "unknown": 52
+      },
+      "fitzpatrick_known_share": 0.9182,
+      "fitzpatrick_5_6_share_of_known": 0.1473,
+      "monk_bucket": {
+        "light_1-3": 387,
+        "medium_4-6": 199,
+        "dark_7-10": 47,
+        "unknown": 3
+      },
+      "monk_7_10_share_of_known": 0.0742
+    },
+    "(no group)|unassigned": {
+      "images": 636,
+      "fitzpatrick": {
+        "FST1": 28,
+        "FST2": 188,
+        "FST3": 166,
+        "FST4": 116,
+        "FST5": 76,
+        "FST6": 10,
+        "unknown": 52
+      },
+      "fitzpatrick_known_share": 0.9182,
+      "fitzpatrick_5_6_share_of_known": 0.1473,
+      "monk_bucket": {
+        "light_1-3": 387,
+        "medium_4-6": 199,
+        "dark_7-10": 47,
+        "unknown": 3
+      },
+      "monk_7_10_share_of_known": 0.0742
+    },
+    "ALL|all": {
+      "images": 6518,
+      "fitzpatrick": {
+        "FST1": 715,
+        "FST2": 2203,
+        "FST3": 1793,
+        "FST4": 929,
+        "FST5": 468,
+        "FST6": 42,
+        "unknown": 368
+      },
+      "fitzpatrick_known_share": 0.9435,
+      "fitzpatrick_5_6_share_of_known": 0.0829,
+      "monk_bucket": {
+        "light_1-3": 4519,
+        "medium_4-6": 1747,
+        "dark_7-10": 231,
+        "unknown": 21
+      },
+      "monk_7_10_share_of_known": 0.0356
+    },
+    "ALL|test": {
+      "images": 827,
+      "fitzpatrick": {
+        "FST1": 112,
+        "FST2": 288,
+        "FST3": 223,
+        "FST4": 101,
+        "FST5": 53,
+        "FST6": 4,
+        "unknown": 46
+      },
+      "fitzpatrick_known_share": 0.9444,
+      "fitzpatrick_5_6_share_of_known": 0.073,
+      "monk_bucket": {
+        "light_1-3": 576,
+        "medium_4-6": 220,
+        "dark_7-10": 31,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.0375
+    },
+    "ALL|train": {
+      "images": 4168,
+      "fitzpatrick": {
+        "FST1": 483,
+        "FST2": 1362,
+        "FST3": 1170,
+        "FST4": 620,
+        "FST5": 283,
+        "FST6": 24,
+        "unknown": 226
+      },
+      "fitzpatrick_known_share": 0.9458,
+      "fitzpatrick_5_6_share_of_known": 0.0779,
+      "monk_bucket": {
+        "light_1-3": 2914,
+        "medium_4-6": 1112,
+        "dark_7-10": 124,
+        "unknown": 18
+      },
+      "monk_7_10_share_of_known": 0.0299
+    },
+    "ALL|unassigned": {
+      "images": 636,
+      "fitzpatrick": {
+        "FST1": 28,
+        "FST2": 188,
+        "FST3": 166,
+        "FST4": 116,
+        "FST5": 76,
+        "FST6": 10,
+        "unknown": 52
+      },
+      "fitzpatrick_known_share": 0.9182,
+      "fitzpatrick_5_6_share_of_known": 0.1473,
+      "monk_bucket": {
+        "light_1-3": 387,
+        "medium_4-6": 199,
+        "dark_7-10": 47,
+        "unknown": 3
+      },
+      "monk_7_10_share_of_known": 0.0742
+    },
+    "ALL|val": {
+      "images": 887,
+      "fitzpatrick": {
+        "FST1": 92,
+        "FST2": 365,
+        "FST3": 234,
+        "FST4": 92,
+        "FST5": 56,
+        "FST6": 4,
+        "unknown": 44
+      },
+      "fitzpatrick_known_share": 0.9504,
+      "fitzpatrick_5_6_share_of_known": 0.0712,
+      "monk_bucket": {
+        "light_1-3": 642,
+        "medium_4-6": 216,
+        "dark_7-10": 29,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.0327
+    },
+    "bite_sting|all": {
+      "images": 401,
+      "fitzpatrick": {
+        "FST1": 41,
+        "FST2": 171,
+        "FST3": 123,
+        "FST4": 33,
+        "FST5": 9,
+        "FST6": 0,
+        "unknown": 24
+      },
+      "fitzpatrick_known_share": 0.9401,
+      "fitzpatrick_5_6_share_of_known": 0.0239,
+      "monk_bucket": {
+        "light_1-3": 321,
+        "medium_4-6": 78,
+        "dark_7-10": 1,
+        "unknown": 1
+      },
+      "monk_7_10_share_of_known": 0.0025
+    },
+    "bite_sting|test": {
+      "images": 64,
+      "fitzpatrick": {
+        "FST1": 4,
+        "FST2": 27,
+        "FST3": 17,
+        "FST4": 9,
+        "FST5": 3,
+        "FST6": 0,
+        "unknown": 4
+      },
+      "fitzpatrick_known_share": 0.9375,
+      "fitzpatrick_5_6_share_of_known": 0.05,
+      "monk_bucket": {
+        "light_1-3": 50,
+        "medium_4-6": 14,
+        "dark_7-10": 0,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.0
+    },
+    "bite_sting|train": {
+      "images": 271,
+      "fitzpatrick": {
+        "FST1": 28,
+        "FST2": 108,
+        "FST3": 87,
+        "FST4": 22,
+        "FST5": 6,
+        "FST6": 0,
+        "unknown": 20
+      },
+      "fitzpatrick_known_share": 0.9262,
+      "fitzpatrick_5_6_share_of_known": 0.0239,
+      "monk_bucket": {
+        "light_1-3": 215,
+        "medium_4-6": 55,
+        "dark_7-10": 0,
+        "unknown": 1
+      },
+      "monk_7_10_share_of_known": 0.0
+    },
+    "bite_sting|val": {
+      "images": 66,
+      "fitzpatrick": {
+        "FST1": 9,
+        "FST2": 36,
+        "FST3": 19,
+        "FST4": 2,
+        "FST5": 0,
+        "FST6": 0,
+        "unknown": 0
+      },
+      "fitzpatrick_known_share": 1.0,
+      "fitzpatrick_5_6_share_of_known": 0.0,
+      "monk_bucket": {
+        "light_1-3": 56,
+        "medium_4-6": 9,
+        "dark_7-10": 1,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.0152
+    },
+    "infection|all": {
+      "images": 1279,
+      "fitzpatrick": {
+        "FST1": 138,
+        "FST2": 420,
+        "FST3": 363,
+        "FST4": 204,
+        "FST5": 96,
+        "FST6": 3,
+        "unknown": 55
+      },
+      "fitzpatrick_known_share": 0.957,
+      "fitzpatrick_5_6_share_of_known": 0.0809,
+      "monk_bucket": {
+        "light_1-3": 900,
+        "medium_4-6": 347,
+        "dark_7-10": 27,
+        "unknown": 5
+      },
+      "monk_7_10_share_of_known": 0.0212
+    },
+    "infection|test": {
+      "images": 178,
+      "fitzpatrick": {
+        "FST1": 24,
+        "FST2": 65,
+        "FST3": 54,
+        "FST4": 19,
+        "FST5": 10,
+        "FST6": 1,
+        "unknown": 5
+      },
+      "fitzpatrick_known_share": 0.9719,
+      "fitzpatrick_5_6_share_of_known": 0.0636,
+      "monk_bucket": {
+        "light_1-3": 138,
+        "medium_4-6": 34,
+        "dark_7-10": 6,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.0337
+    },
+    "infection|train": {
+      "images": 904,
+      "fitzpatrick": {
+        "FST1": 95,
+        "FST2": 283,
+        "FST3": 245,
+        "FST4": 158,
+        "FST5": 78,
+        "FST6": 2,
+        "unknown": 43
+      },
+      "fitzpatrick_known_share": 0.9524,
+      "fitzpatrick_5_6_share_of_known": 0.0929,
+      "monk_bucket": {
+        "light_1-3": 615,
+        "medium_4-6": 268,
+        "dark_7-10": 16,
+        "unknown": 5
+      },
+      "monk_7_10_share_of_known": 0.0178
+    },
+    "infection|val": {
+      "images": 197,
+      "fitzpatrick": {
+        "FST1": 19,
+        "FST2": 72,
+        "FST3": 64,
+        "FST4": 27,
+        "FST5": 8,
+        "FST6": 0,
+        "unknown": 7
+      },
+      "fitzpatrick_known_share": 0.9645,
+      "fitzpatrick_5_6_share_of_known": 0.0421,
+      "monk_bucket": {
+        "light_1-3": 147,
+        "medium_4-6": 45,
+        "dark_7-10": 5,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.0254
+    },
+    "rash|all": {
+      "images": 3868,
+      "fitzpatrick": {
+        "FST1": 443,
+        "FST2": 1312,
+        "FST3": 1063,
+        "FST4": 535,
+        "FST5": 266,
+        "FST6": 29,
+        "unknown": 220
+      },
+      "fitzpatrick_known_share": 0.9431,
+      "fitzpatrick_5_6_share_of_known": 0.0809,
+      "monk_bucket": {
+        "light_1-3": 2694,
+        "medium_4-6": 1019,
+        "dark_7-10": 146,
+        "unknown": 9
+      },
+      "monk_7_10_share_of_known": 0.0378
+    },
+    "rash|test": {
+      "images": 543,
+      "fitzpatrick": {
+        "FST1": 76,
+        "FST2": 178,
+        "FST3": 143,
+        "FST4": 71,
+        "FST5": 39,
+        "FST6": 3,
+        "unknown": 33
+      },
+      "fitzpatrick_known_share": 0.9392,
+      "fitzpatrick_5_6_share_of_known": 0.0824,
+      "monk_bucket": {
+        "light_1-3": 365,
+        "medium_4-6": 153,
+        "dark_7-10": 25,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.046
+    },
+    "rash|train": {
+      "images": 2748,
+      "fitzpatrick": {
+        "FST1": 308,
+        "FST2": 897,
+        "FST3": 784,
+        "FST4": 402,
+        "FST5": 182,
+        "FST6": 22,
+        "unknown": 153
+      },
+      "fitzpatrick_known_share": 0.9443,
+      "fitzpatrick_5_6_share_of_known": 0.0786,
+      "monk_bucket": {
+        "light_1-3": 1926,
+        "medium_4-6": 712,
+        "dark_7-10": 101,
+        "unknown": 9
+      },
+      "monk_7_10_share_of_known": 0.0369
+    },
+    "rash|val": {
+      "images": 577,
+      "fitzpatrick": {
+        "FST1": 59,
+        "FST2": 237,
+        "FST3": 136,
+        "FST4": 62,
+        "FST5": 45,
+        "FST6": 4,
+        "unknown": 34
+      },
+      "fitzpatrick_known_share": 0.9411,
+      "fitzpatrick_5_6_share_of_known": 0.0902,
+      "monk_bucket": {
+        "light_1-3": 403,
+        "medium_4-6": 154,
+        "dark_7-10": 20,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.0347
+    },
+    "spot_growth|all": {
+      "images": 123,
+      "fitzpatrick": {
+        "FST1": 37,
+        "FST2": 31,
+        "FST3": 21,
+        "FST4": 15,
+        "FST5": 12,
+        "FST6": 0,
+        "unknown": 7
+      },
+      "fitzpatrick_known_share": 0.9431,
+      "fitzpatrick_5_6_share_of_known": 0.1034,
+      "monk_bucket": {
+        "light_1-3": 79,
+        "medium_4-6": 38,
+        "dark_7-10": 6,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.0488
+    },
+    "spot_growth|test": {
+      "images": 16,
+      "fitzpatrick": {
+        "FST1": 5,
+        "FST2": 7,
+        "FST3": 0,
+        "FST4": 2,
+        "FST5": 1,
+        "FST6": 0,
+        "unknown": 1
+      },
+      "fitzpatrick_known_share": 0.9375,
+      "fitzpatrick_5_6_share_of_known": 0.0667,
+      "monk_bucket": {
+        "light_1-3": 6,
+        "medium_4-6": 10,
+        "dark_7-10": 0,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.0
+    },
+    "spot_growth|train": {
+      "images": 94,
+      "fitzpatrick": {
+        "FST1": 30,
+        "FST2": 18,
+        "FST3": 19,
+        "FST4": 13,
+        "FST5": 8,
+        "FST6": 0,
+        "unknown": 6
+      },
+      "fitzpatrick_known_share": 0.9362,
+      "fitzpatrick_5_6_share_of_known": 0.0909,
+      "monk_bucket": {
+        "light_1-3": 64,
+        "medium_4-6": 27,
+        "dark_7-10": 3,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.0319
+    },
+    "spot_growth|val": {
+      "images": 13,
+      "fitzpatrick": {
+        "FST1": 2,
+        "FST2": 6,
+        "FST3": 2,
+        "FST4": 0,
+        "FST5": 3,
+        "FST6": 0,
+        "unknown": 0
+      },
+      "fitzpatrick_known_share": 1.0,
+      "fitzpatrick_5_6_share_of_known": 0.2308,
+      "monk_bucket": {
+        "light_1-3": 9,
+        "medium_4-6": 1,
+        "dark_7-10": 3,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.2308
+    },
+    "wound_scar|all": {
+      "images": 211,
+      "fitzpatrick": {
+        "FST1": 28,
+        "FST2": 81,
+        "FST3": 57,
+        "FST4": 26,
+        "FST5": 9,
+        "FST6": 0,
+        "unknown": 10
+      },
+      "fitzpatrick_known_share": 0.9526,
+      "fitzpatrick_5_6_share_of_known": 0.0448,
+      "monk_bucket": {
+        "light_1-3": 138,
+        "medium_4-6": 66,
+        "dark_7-10": 4,
+        "unknown": 3
+      },
+      "monk_7_10_share_of_known": 0.0192
+    },
+    "wound_scar|test": {
+      "images": 26,
+      "fitzpatrick": {
+        "FST1": 3,
+        "FST2": 11,
+        "FST3": 9,
+        "FST4": 0,
+        "FST5": 0,
+        "FST6": 0,
+        "unknown": 3
+      },
+      "fitzpatrick_known_share": 0.8846,
+      "fitzpatrick_5_6_share_of_known": 0.0,
+      "monk_bucket": {
+        "light_1-3": 17,
+        "medium_4-6": 9,
+        "dark_7-10": 0,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.0
+    },
+    "wound_scar|train": {
+      "images": 151,
+      "fitzpatrick": {
+        "FST1": 22,
+        "FST2": 56,
+        "FST3": 35,
+        "FST4": 25,
+        "FST5": 9,
+        "FST6": 0,
+        "unknown": 4
+      },
+      "fitzpatrick_known_share": 0.9735,
+      "fitzpatrick_5_6_share_of_known": 0.0612,
+      "monk_bucket": {
+        "light_1-3": 94,
+        "medium_4-6": 50,
+        "dark_7-10": 4,
+        "unknown": 3
+      },
+      "monk_7_10_share_of_known": 0.027
+    },
+    "wound_scar|val": {
+      "images": 34,
+      "fitzpatrick": {
+        "FST1": 3,
+        "FST2": 14,
+        "FST3": 13,
+        "FST4": 1,
+        "FST5": 0,
+        "FST6": 0,
+        "unknown": 3
+      },
+      "fitzpatrick_known_share": 0.9118,
+      "fitzpatrick_5_6_share_of_known": 0.0,
+      "monk_bucket": {
+        "light_1-3": 27,
+        "medium_4-6": 7,
+        "dark_7-10": 0,
+        "unknown": 0
+      },
+      "monk_7_10_share_of_known": 0.0
+    }
+  }
+}

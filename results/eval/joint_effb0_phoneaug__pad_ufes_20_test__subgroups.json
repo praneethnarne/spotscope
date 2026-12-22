@@ -1,0 +1,1271 @@
+{
+  "meta": {
+    "run": "joint_effb0_phoneaug",
+    "collection": "pad_ufes_20",
+    "split": "test",
+    "low_support_threshold": 30,
+    "n_bootstrap": 1000
+  },
+  "anchor": {
+    "reference": "results\\eval\\joint_effb0_phoneaug__pad_ufes_20_test__triage.json",
+    "reproduces": true,
+    "committed_accuracy": 0.7987987987987988,
+    "this_run_accuracy": 0.7988,
+    "committed_confusion_matrix": [
+      [
+        57,
+        3,
+        14
+      ],
+      [
+        3,
+        79,
+        14
+      ],
+      [
+        9,
+        24,
+        130
+      ]
+    ],
+    "this_run_confusion_matrix": [
+      [
+        57,
+        3,
+        14
+      ],
+      [
+        3,
+        79,
+        14
+      ],
+      [
+        9,
+        24,
+        130
+      ]
+    ]
+  },
+  "overall": {
+    "n": 333,
+    "n_malignant": 163,
+    "class_support": {
+      "benign": 74,
+      "indeterminate": 96,
+      "malignant": 163
+    },
+    "accuracy": 0.7988,
+    "accuracy_ci": [
+      0.7538,
+      0.8378
+    ],
+    "macro_f1": 0.7964,
+    "per_class_recall": {
+      "benign": 0.7703,
+      "indeterminate": 0.8229,
+      "malignant": 0.7975
+    },
+    "per_class_recall_ci": {
+      "benign": [
+        0.6667,
+        0.8625
+      ],
+      "indeterminate": [
+        0.7449,
+        0.8932
+      ],
+      "malignant": [
+        0.7358,
+        0.8497
+      ]
+    },
+    "low_support": false,
+    "low_support_classes": [],
+    "confusion_matrix": [
+      [
+        57,
+        3,
+        14
+      ],
+      [
+        3,
+        79,
+        14
+      ],
+      [
+        9,
+        24,
+        130
+      ]
+    ]
+  },
+  "slices": {
+    "diagnosis_method": {
+      "histopathology": {
+        "n": 198,
+        "n_malignant": 163,
+        "class_support": {
+          "benign": 10,
+          "indeterminate": 25,
+          "malignant": 163
+        },
+        "accuracy": 0.7424,
+        "accuracy_ci": [
+          0.6818,
+          0.798
+        ],
+        "macro_f1": 0.5508,
+        "per_class_recall": {
+          "benign": 0.6,
+          "indeterminate": 0.44,
+          "malignant": 0.7975
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.2854,
+            0.9
+          ],
+          "indeterminate": [
+            0.2581,
+            0.6452
+          ],
+          "malignant": [
+            0.7396,
+            0.8512
+          ]
+        },
+        "low_support": false,
+        "low_support_classes": [
+          "benign",
+          "indeterminate"
+        ],
+        "confusion_matrix": [
+          [
+            6,
+            0,
+            4
+          ],
+          [
+            2,
+            11,
+            12
+          ],
+          [
+            9,
+            24,
+            130
+          ]
+        ]
+      },
+      "single image expert consensus": {
+        "n": 135,
+        "n_malignant": 0,
+        "class_support": {
+          "benign": 64,
+          "indeterminate": 71,
+          "malignant": 0
+        },
+        "accuracy": 0.8815,
+        "accuracy_ci": [
+          0.8296,
+          0.9333
+        ],
+        "macro_f1": 0.9185,
+        "per_class_recall": {
+          "benign": 0.7969,
+          "indeterminate": 0.9577,
+          "malignant": null
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.7,
+            0.8971
+          ],
+          "indeterminate": [
+            0.9118,
+            1.0
+          ],
+          "malignant": null
+        },
+        "low_support": true,
+        "low_support_classes": [],
+        "confusion_matrix": [
+          [
+            51,
+            3,
+            10
+          ],
+          [
+            1,
+            68,
+            2
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "fitzpatrick_skin_type": {
+      "I": {
+        "n": 16,
+        "n_malignant": 12,
+        "class_support": {
+          "benign": 1,
+          "indeterminate": 3,
+          "malignant": 12
+        },
+        "accuracy": 0.6875,
+        "accuracy_ci": [
+          0.5,
+          0.875
+        ],
+        "macro_f1": 0.6678,
+        "per_class_recall": {
+          "benign": 1.0,
+          "indeterminate": 1.0,
+          "malignant": 0.5833
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            1.0,
+            1.0
+          ],
+          "indeterminate": [
+            1.0,
+            1.0
+          ],
+          "malignant": [
+            0.3077,
+            0.8571
+          ]
+        },
+        "low_support": true,
+        "low_support_classes": [
+          "benign",
+          "indeterminate",
+          "malignant"
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            3,
+            0
+          ],
+          [
+            1,
+            4,
+            7
+          ]
+        ]
+      },
+      "II": {
+        "n": 142,
+        "n_malignant": 107,
+        "class_support": {
+          "benign": 15,
+          "indeterminate": 20,
+          "malignant": 107
+        },
+        "accuracy": 0.7817,
+        "accuracy_ci": [
+          0.7113,
+          0.8521
+        ],
+        "macro_f1": 0.6729,
+        "per_class_recall": {
+          "benign": 0.7333,
+          "indeterminate": 0.55,
+          "malignant": 0.8318
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.5,
+            0.9412
+          ],
+          "indeterminate": [
+            0.3333,
+            0.7619
+          ],
+          "malignant": [
+            0.7551,
+            0.9048
+          ]
+        },
+        "low_support": false,
+        "low_support_classes": [
+          "benign",
+          "indeterminate"
+        ],
+        "confusion_matrix": [
+          [
+            11,
+            0,
+            4
+          ],
+          [
+            2,
+            11,
+            7
+          ],
+          [
+            6,
+            12,
+            89
+          ]
+        ]
+      },
+      "III": {
+        "n": 55,
+        "n_malignant": 40,
+        "class_support": {
+          "benign": 5,
+          "indeterminate": 10,
+          "malignant": 40
+        },
+        "accuracy": 0.7273,
+        "accuracy_ci": [
+          0.6,
+          0.8545
+        ],
+        "macro_f1": 0.6423,
+        "per_class_recall": {
+          "benign": 0.6,
+          "indeterminate": 0.6,
+          "malignant": 0.775
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.0,
+            1.0
+          ],
+          "indeterminate": [
+            0.2857,
+            0.8889
+          ],
+          "malignant": [
+            0.6341,
+            0.9
+          ]
+        },
+        "low_support": false,
+        "low_support_classes": [
+          "benign",
+          "indeterminate"
+        ],
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            2
+          ],
+          [
+            0,
+            6,
+            4
+          ],
+          [
+            2,
+            7,
+            31
+          ]
+        ]
+      },
+      "IV": {
+        "n": 5,
+        "n_malignant": 3,
+        "class_support": {
+          "benign": 0,
+          "indeterminate": 2,
+          "malignant": 3
+        },
+        "accuracy": 0.6,
+        "accuracy_ci": [
+          0.2,
+          1.0
+        ],
+        "macro_f1": 0.5833,
+        "per_class_recall": {
+          "benign": null,
+          "indeterminate": 0.5,
+          "malignant": 0.6667
+        },
+        "per_class_recall_ci": {
+          "benign": null,
+          "indeterminate": [
+            0.0,
+            1.0
+          ],
+          "malignant": [
+            0.0,
+            1.0
+          ]
+        },
+        "low_support": true,
+        "low_support_classes": [
+          "indeterminate",
+          "malignant"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      },
+      "V-VI": {
+        "n": 3,
+        "n_malignant": 1,
+        "class_support": {
+          "benign": 0,
+          "indeterminate": 2,
+          "malignant": 1
+        },
+        "accuracy": 0.6667,
+        "accuracy_ci": [
+          0.0,
+          1.0
+        ],
+        "macro_f1": 0.6667,
+        "per_class_recall": {
+          "benign": null,
+          "indeterminate": 0.5,
+          "malignant": 1.0
+        },
+        "per_class_recall_ci": {
+          "benign": null,
+          "indeterminate": [
+            0.0,
+            1.0
+          ],
+          "malignant": [
+            1.0,
+            1.0
+          ]
+        },
+        "low_support": true,
+        "low_support_classes": [
+          "indeterminate",
+          "malignant"
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ]
+      },
+      "unrecorded": {
+        "n": 112,
+        "n_malignant": 0,
+        "class_support": {
+          "benign": 53,
+          "indeterminate": 59,
+          "malignant": 0
+        },
+        "accuracy": 0.8839,
+        "accuracy_ci": [
+          0.8214,
+          0.9375
+        ],
+        "macro_f1": 0.9165,
+        "per_class_recall": {
+          "benign": 0.7925,
+          "indeterminate": 0.9661,
+          "malignant": null
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.6808,
+            0.9016
+          ],
+          "indeterminate": [
+            0.9104,
+            1.0
+          ],
+          "malignant": null
+        },
+        "low_support": true,
+        "low_support_classes": [],
+        "confusion_matrix": [
+          [
+            42,
+            3,
+            8
+          ],
+          [
+            1,
+            57,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "skin_type_recorded": {
+      "recorded": {
+        "n": 221,
+        "n_malignant": 163,
+        "class_support": {
+          "benign": 21,
+          "indeterminate": 37,
+          "malignant": 163
+        },
+        "accuracy": 0.7557,
+        "accuracy_ci": [
+          0.6967,
+          0.81
+        ],
+        "macro_f1": 0.6673,
+        "per_class_recall": {
+          "benign": 0.7143,
+          "indeterminate": 0.5946,
+          "malignant": 0.7975
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.5,
+            0.9092
+          ],
+          "indeterminate": [
+            0.4333,
+            0.7568
+          ],
+          "malignant": [
+            0.7347,
+            0.8606
+          ]
+        },
+        "low_support": false,
+        "low_support_classes": [
+          "benign"
+        ],
+        "confusion_matrix": [
+          [
+            15,
+            0,
+            6
+          ],
+          [
+            2,
+            22,
+            13
+          ],
+          [
+            9,
+            24,
+            130
+          ]
+        ]
+      },
+      "unrecorded": {
+        "n": 112,
+        "n_malignant": 0,
+        "class_support": {
+          "benign": 53,
+          "indeterminate": 59,
+          "malignant": 0
+        },
+        "accuracy": 0.8839,
+        "accuracy_ci": [
+          0.8214,
+          0.9375
+        ],
+        "macro_f1": 0.9165,
+        "per_class_recall": {
+          "benign": 0.7925,
+          "indeterminate": 0.9661,
+          "malignant": null
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.6808,
+            0.9016
+          ],
+          "indeterminate": [
+            0.9104,
+            1.0
+          ],
+          "malignant": null
+        },
+        "low_support": true,
+        "low_support_classes": [],
+        "confusion_matrix": [
+          [
+            42,
+            3,
+            8
+          ],
+          [
+            1,
+            57,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "age_band": {
+      "40-59": {
+        "n": 105,
+        "n_malignant": 49,
+        "class_support": {
+          "benign": 22,
+          "indeterminate": 34,
+          "malignant": 49
+        },
+        "accuracy": 0.819,
+        "accuracy_ci": [
+          0.7429,
+          0.8857
+        ],
+        "macro_f1": 0.819,
+        "per_class_recall": {
+          "benign": 0.8182,
+          "indeterminate": 0.8529,
+          "malignant": 0.7959
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.65,
+            0.96
+          ],
+          "indeterminate": [
+            0.7222,
+            0.963
+          ],
+          "malignant": [
+            0.6791,
+            0.9032
+          ]
+        },
+        "low_support": false,
+        "low_support_classes": [
+          "benign"
+        ],
+        "confusion_matrix": [
+          [
+            18,
+            0,
+            4
+          ],
+          [
+            0,
+            29,
+            5
+          ],
+          [
+            5,
+            5,
+            39
+          ]
+        ]
+      },
+      "60-79": {
+        "n": 147,
+        "n_malignant": 74,
+        "class_support": {
+          "benign": 27,
+          "indeterminate": 46,
+          "malignant": 74
+        },
+        "accuracy": 0.7347,
+        "accuracy_ci": [
+          0.6599,
+          0.8027
+        ],
+        "macro_f1": 0.722,
+        "per_class_recall": {
+          "benign": 0.6296,
+          "indeterminate": 0.7826,
+          "malignant": 0.7432
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.4284,
+            0.8182
+          ],
+          "indeterminate": [
+            0.6667,
+            0.8974
+          ],
+          "malignant": [
+            0.6418,
+            0.8357
+          ]
+        },
+        "low_support": false,
+        "low_support_classes": [
+          "benign"
+        ],
+        "confusion_matrix": [
+          [
+            17,
+            2,
+            8
+          ],
+          [
+            2,
+            36,
+            8
+          ],
+          [
+            4,
+            15,
+            55
+          ]
+        ]
+      },
+      "80+": {
+        "n": 50,
+        "n_malignant": 30,
+        "class_support": {
+          "benign": 10,
+          "indeterminate": 10,
+          "malignant": 30
+        },
+        "accuracy": 0.88,
+        "accuracy_ci": [
+          0.78,
+          0.96
+        ],
+        "macro_f1": 0.8699,
+        "per_class_recall": {
+          "benign": 0.9,
+          "indeterminate": 0.9,
+          "malignant": 0.8667
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.6667,
+            1.0
+          ],
+          "indeterminate": [
+            0.6998,
+            1.0
+          ],
+          "malignant": [
+            0.7333,
+            0.9697
+          ]
+        },
+        "low_support": false,
+        "low_support_classes": [
+          "benign",
+          "indeterminate"
+        ],
+        "confusion_matrix": [
+          [
+            9,
+            1,
+            0
+          ],
+          [
+            0,
+            9,
+            1
+          ],
+          [
+            0,
+            4,
+            26
+          ]
+        ]
+      },
+      "<40": {
+        "n": 31,
+        "n_malignant": 10,
+        "class_support": {
+          "benign": 15,
+          "indeterminate": 6,
+          "malignant": 10
+        },
+        "accuracy": 0.9032,
+        "accuracy_ci": [
+          0.7742,
+          1.0
+        ],
+        "macro_f1": 0.9049,
+        "per_class_recall": {
+          "benign": 0.8667,
+          "indeterminate": 0.8333,
+          "malignant": 1.0
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.6923,
+            1.0
+          ],
+          "indeterminate": [
+            0.5,
+            1.0
+          ],
+          "malignant": [
+            1.0,
+            1.0
+          ]
+        },
+        "low_support": true,
+        "low_support_classes": [
+          "benign",
+          "indeterminate",
+          "malignant"
+        ],
+        "confusion_matrix": [
+          [
+            13,
+            0,
+            2
+          ],
+          [
+            1,
+            5,
+            0
+          ],
+          [
+            0,
+            0,
+            10
+          ]
+        ]
+      }
+    },
+    "sex": {
+      "female": {
+        "n": 110,
+        "n_malignant": 79,
+        "class_support": {
+          "benign": 14,
+          "indeterminate": 17,
+          "malignant": 79
+        },
+        "accuracy": 0.7636,
+        "accuracy_ci": [
+          0.6818,
+          0.8364
+        ],
+        "macro_f1": 0.6983,
+        "per_class_recall": {
+          "benign": 0.8571,
+          "indeterminate": 0.5882,
+          "malignant": 0.7848
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.625,
+            1.0
+          ],
+          "indeterminate": [
+            0.3333,
+            0.8182
+          ],
+          "malignant": [
+            0.6883,
+            0.8684
+          ]
+        },
+        "low_support": false,
+        "low_support_classes": [
+          "benign",
+          "indeterminate"
+        ],
+        "confusion_matrix": [
+          [
+            12,
+            0,
+            2
+          ],
+          [
+            1,
+            10,
+            6
+          ],
+          [
+            5,
+            12,
+            62
+          ]
+        ]
+      },
+      "male": {
+        "n": 111,
+        "n_malignant": 84,
+        "class_support": {
+          "benign": 7,
+          "indeterminate": 20,
+          "malignant": 84
+        },
+        "accuracy": 0.7477,
+        "accuracy_ci": [
+          0.6667,
+          0.8198
+        ],
+        "macro_f1": 0.5933,
+        "per_class_recall": {
+          "benign": 0.4286,
+          "indeterminate": 0.6,
+          "malignant": 0.8095
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.0,
+            0.8589
+          ],
+          "indeterminate": [
+            0.3636,
+            0.8
+          ],
+          "malignant": [
+            0.7282,
+            0.8875
+          ]
+        },
+        "low_support": false,
+        "low_support_classes": [
+          "benign",
+          "indeterminate"
+        ],
+        "confusion_matrix": [
+          [
+            3,
+            0,
+            4
+          ],
+          [
+            1,
+            12,
+            7
+          ],
+          [
+            4,
+            12,
+            68
+          ]
+        ]
+      },
+      "unrecorded": {
+        "n": 112,
+        "n_malignant": 0,
+        "class_support": {
+          "benign": 53,
+          "indeterminate": 59,
+          "malignant": 0
+        },
+        "accuracy": 0.8839,
+        "accuracy_ci": [
+          0.8214,
+          0.9375
+        ],
+        "macro_f1": 0.9165,
+        "per_class_recall": {
+          "benign": 0.7925,
+          "indeterminate": 0.9661,
+          "malignant": null
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.6808,
+            0.9016
+          ],
+          "indeterminate": [
+            0.9104,
+            1.0
+          ],
+          "malignant": null
+        },
+        "low_support": true,
+        "low_support_classes": [],
+        "confusion_matrix": [
+          [
+            42,
+            3,
+            8
+          ],
+          [
+            1,
+            57,
+            1
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ]
+      }
+    },
+    "body_site": {
+      "Head and neck": {
+        "n": 125,
+        "n_malignant": 80,
+        "class_support": {
+          "benign": 24,
+          "indeterminate": 21,
+          "malignant": 80
+        },
+        "accuracy": 0.76,
+        "accuracy_ci": [
+          0.688,
+          0.832
+        ],
+        "macro_f1": 0.7275,
+        "per_class_recall": {
+          "benign": 0.8333,
+          "indeterminate": 0.7143,
+          "malignant": 0.75
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.6783,
+            0.9643
+          ],
+          "indeterminate": [
+            0.5263,
+            0.8949
+          ],
+          "malignant": [
+            0.6486,
+            0.8471
+          ]
+        },
+        "low_support": false,
+        "low_support_classes": [
+          "benign",
+          "indeterminate"
+        ],
+        "confusion_matrix": [
+          [
+            20,
+            1,
+            3
+          ],
+          [
+            2,
+            15,
+            4
+          ],
+          [
+            4,
+            16,
+            60
+          ]
+        ]
+      },
+      "Lower extremity": {
+        "n": 10,
+        "n_malignant": 5,
+        "class_support": {
+          "benign": 2,
+          "indeterminate": 3,
+          "malignant": 5
+        },
+        "accuracy": 0.6,
+        "accuracy_ci": [
+          0.3,
+          0.9
+        ],
+        "macro_f1": 0.5889,
+        "per_class_recall": {
+          "benign": 0.5,
+          "indeterminate": 0.6667,
+          "malignant": 0.6
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.0,
+            1.0
+          ],
+          "indeterminate": [
+            0.0,
+            1.0
+          ],
+          "malignant": [
+            0.1357,
+            1.0
+          ]
+        },
+        "low_support": true,
+        "low_support_classes": [
+          "benign",
+          "indeterminate",
+          "malignant"
+        ],
+        "confusion_matrix": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            1,
+            3
+          ]
+        ]
+      },
+      "Trunk": {
+        "n": 90,
+        "n_malignant": 44,
+        "class_support": {
+          "benign": 32,
+          "indeterminate": 14,
+          "malignant": 44
+        },
+        "accuracy": 0.8556,
+        "accuracy_ci": [
+          0.7778,
+          0.9222
+        ],
+        "macro_f1": 0.8533,
+        "per_class_recall": {
+          "benign": 0.7812,
+          "indeterminate": 0.8571,
+          "malignant": 0.9091
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.6087,
+            0.913
+          ],
+          "indeterminate": [
+            0.6364,
+            1.0
+          ],
+          "malignant": [
+            0.8095,
+            0.98
+          ]
+        },
+        "low_support": false,
+        "low_support_classes": [
+          "indeterminate"
+        ],
+        "confusion_matrix": [
+          [
+            25,
+            0,
+            7
+          ],
+          [
+            1,
+            12,
+            1
+          ],
+          [
+            2,
+            2,
+            40
+          ]
+        ]
+      },
+      "Upper extremity": {
+        "n": 108,
+        "n_malignant": 34,
+        "class_support": {
+          "benign": 16,
+          "indeterminate": 58,
+          "malignant": 34
+        },
+        "accuracy": 0.8148,
+        "accuracy_ci": [
+          0.75,
+          0.8889
+        ],
+        "macro_f1": 0.7927,
+        "per_class_recall": {
+          "benign": 0.6875,
+          "indeterminate": 0.8621,
+          "malignant": 0.7941
+        },
+        "per_class_recall_ci": {
+          "benign": [
+            0.4444,
+            0.9049
+          ],
+          "indeterminate": [
+            0.7704,
+            0.9452
+          ],
+          "malignant": [
+            0.6471,
+            0.9231
+          ]
+        },
+        "low_support": false,
+        "low_support_classes": [
+          "benign"
+        ],
+        "confusion_matrix": [
+          [
+            11,
+            2,
+            3
+          ],
+          [
+            0,
+            50,
+            8
+          ],
+          [
+            2,
+            5,
+            27
+          ]
+        ]
+      }
+    }
+  },
+  "skin_type_recorded_by_class": {
+    "unrecorded": {
+      "benign": 53,
+      "indeterminate": 59
+    },
+    "recorded": {
+      "malignant": 163,
+      "benign": 21,
+      "indeterminate": 37
+    }
+  }
+}

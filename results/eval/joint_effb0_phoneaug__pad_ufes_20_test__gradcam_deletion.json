@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "run": "joint_effb0_phoneaug",
+    "collection": "pad_ufes_20",
+    "split": "test",
+    "n": 333,
+    "grid": "7x7",
+    "steps_cells_removed": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8,
+      12,
+      18,
+      25,
+      35,
+      49
+    ],
+    "fill": "gaussian blur, kernel 51, sigma 20 (normalised input space)",
+    "random_seeds": 5,
+    "target": "predicted lesion type's softmax probability (uncalibrated)"
+  },
+  "deletion_auc": {
+    "gradcam_mean": 0.3723,
+    "random_mean": 0.4775,
+    "paired_diff_mean": -0.1052,
+    "paired_diff_ci95": [
+      -0.1209,
+      -0.0887
+    ],
+    "share_images_gradcam_lower": 0.7387
+  },
+  "mean_curve": {
+    "gradcam": [
+      0.6882,
+      0.6461,
+      0.6162,
+      0.6037,
+      0.5628,
+      0.5129,
+      0.4665,
+      0.4194,
+      0.3609,
+      0.2814,
+      0.1463
+    ],
+    "random": [
+      0.6882,
+      0.683,
+      0.6761,
+      0.668,
+      0.6531,
+      0.6354,
+      0.6147,
+      0.567,
+      0.5053,
+      0.3964,
+      0.1463
+    ]
+  }
+}

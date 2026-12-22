@@ -1,0 +1,31 @@
+{
+  "run": "joint_effb0_phoneaug_w4",
+  "fitted_on_train_of": [
+    "pad_ufes_20",
+    "ham10000"
+  ],
+  "keep_target": 0.95,
+  "threshold": 4181.378557692714,
+  "feature_dim": 1280,
+  "class_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "threshold_rule": "per_collection",
+  "val_rejected": 0.017250126839167934,
+  "val_rejected_by_collection": {
+    "pad_ufes_20": 0.05194805194805195,
+    "ham10000": 0.010823812387251955
+  },
+  "test_rejected": {
+    "pad_ufes_20": 0.057057057057057055,
+    "ham10000": 0.012077294685990338
+  },
+  "not_measured": "share of scars, rashes or non-skin photos caught -- needs a labelled set of non-lesion images"
+}

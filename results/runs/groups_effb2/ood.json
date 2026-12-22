@@ -1,0 +1,26 @@
+{
+  "run": "groups_effb2",
+  "fitted_on_train_of": [
+    "groups"
+  ],
+  "keep_target": 0.95,
+  "threshold": 2880.660838899636,
+  "feature_dim": 1408,
+  "class_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "threshold_rule": "pooled",
+  "val_rejected": 0.050335570469798654,
+  "val_rejected_by_collection": {
+    "groups": 0.050335570469798654
+  },
+  "test_rejected": {
+    "groups": 0.06206896551724138,
+    "ham10000": 0.022946859903381644
+  },
+  "not_measured": "share of scars, rashes or non-skin photos caught -- needs a labelled set of non-lesion images"
+}

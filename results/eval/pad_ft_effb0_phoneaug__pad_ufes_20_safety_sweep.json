@@ -1,0 +1,159 @@
+{
+  "meta": {
+    "run": "pad_ft_effb0_phoneaug",
+    "collection": "pad_ufes_20",
+    "temperature": 0.8032,
+    "thresholds_fitted_on": "val",
+    "test_seen_before": true
+  },
+  "rules": {
+    "abstain": {
+      "0.9": {
+        "threshold": 0.64,
+        "met_on_val": true,
+        "val": {
+          "threshold": 0.64,
+          "malignant_caught_or_referred": 0.9117647058823529,
+          "share_of_images_referred": 0.1461038961038961,
+          "benign_referred": 0.0684931506849315,
+          "benign_called_malignant_unreferred": 0.0684931506849315,
+          "n": 308,
+          "n_malignant": 136,
+          "n_benign": 73
+        },
+        "test": {
+          "threshold": 0.64,
+          "malignant_caught_or_referred": 0.9447852760736196,
+          "share_of_images_referred": 0.12912912912912913,
+          "benign_referred": 0.06756756756756757,
+          "benign_called_malignant_unreferred": 0.13513513513513514,
+          "n": 333,
+          "n_malignant": 163,
+          "n_benign": 74
+        }
+      },
+      "0.95": {
+        "threshold": 0.76,
+        "met_on_val": true,
+        "val": {
+          "threshold": 0.76,
+          "malignant_caught_or_referred": 0.9558823529411765,
+          "share_of_images_referred": 0.288961038961039,
+          "benign_referred": 0.1780821917808219,
+          "benign_called_malignant_unreferred": 0.0547945205479452,
+          "n": 308,
+          "n_malignant": 136,
+          "n_benign": 73
+        },
+        "test": {
+          "threshold": 0.76,
+          "malignant_caught_or_referred": 0.9754601226993865,
+          "share_of_images_referred": 0.27927927927927926,
+          "benign_referred": 0.14864864864864866,
+          "benign_called_malignant_unreferred": 0.10810810810810811,
+          "n": 333,
+          "n_malignant": 163,
+          "n_benign": 74
+        }
+      },
+      "0.98": {
+        "threshold": 0.95,
+        "met_on_val": true,
+        "val": {
+          "threshold": 0.95,
+          "malignant_caught_or_referred": 0.9852941176470589,
+          "share_of_images_referred": 0.7077922077922078,
+          "benign_referred": 0.5205479452054794,
+          "benign_called_malignant_unreferred": 0.0136986301369863,
+          "n": 308,
+          "n_malignant": 136,
+          "n_benign": 73
+        },
+        "test": {
+          "threshold": 0.95,
+          "malignant_caught_or_referred": 1.0,
+          "share_of_images_referred": 0.6696696696696697,
+          "benign_referred": 0.43243243243243246,
+          "benign_called_malignant_unreferred": 0.02702702702702703,
+          "n": 333,
+          "n_malignant": 163,
+          "n_benign": 74
+        }
+      }
+    },
+    "refer": {
+      "0.9": {
+        "threshold": 0.26,
+        "met_on_val": true,
+        "val": {
+          "threshold": 0.26,
+          "malignant_caught_or_referred": 0.9044117647058824,
+          "share_of_images_referred": 0.5454545454545454,
+          "benign_referred": 0.1917808219178082,
+          "benign_called_malignant_unreferred": 0.0,
+          "n": 308,
+          "n_malignant": 136,
+          "n_benign": 73
+        },
+        "test": {
+          "threshold": 0.26,
+          "malignant_caught_or_referred": 0.9631901840490797,
+          "share_of_images_referred": 0.6366366366366366,
+          "benign_referred": 0.20270270270270271,
+          "benign_called_malignant_unreferred": 0.0,
+          "n": 333,
+          "n_malignant": 163,
+          "n_benign": 74
+        }
+      },
+      "0.95": {
+        "threshold": 0.2,
+        "met_on_val": true,
+        "val": {
+          "threshold": 0.2,
+          "malignant_caught_or_referred": 0.9558823529411765,
+          "share_of_images_referred": 0.6168831168831169,
+          "benign_referred": 0.2465753424657534,
+          "benign_called_malignant_unreferred": 0.0,
+          "n": 308,
+          "n_malignant": 136,
+          "n_benign": 73
+        },
+        "test": {
+          "threshold": 0.2,
+          "malignant_caught_or_referred": 0.9631901840490797,
+          "share_of_images_referred": 0.6696696696696697,
+          "benign_referred": 0.22972972972972974,
+          "benign_called_malignant_unreferred": 0.0,
+          "n": 333,
+          "n_malignant": 163,
+          "n_benign": 74
+        }
+      },
+      "0.98": {
+        "threshold": 0.05,
+        "met_on_val": true,
+        "val": {
+          "threshold": 0.05,
+          "malignant_caught_or_referred": 0.9852941176470589,
+          "share_of_images_referred": 0.7987012987012987,
+          "benign_referred": 0.4520547945205479,
+          "benign_called_malignant_unreferred": 0.0,
+          "n": 308,
+          "n_malignant": 136,
+          "n_benign": 73
+        },
+        "test": {
+          "threshold": 0.05,
+          "malignant_caught_or_referred": 1.0,
+          "share_of_images_referred": 0.8108108108108109,
+          "benign_referred": 0.3918918918918919,
+          "benign_called_malignant_unreferred": 0.0,
+          "n": 333,
+          "n_malignant": 163,
+          "n_benign": 74
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "n_images": 2298,
+  "n_patients": 1373,
+  "n_lesions": 1891,
+  "finest_split_unit": "patient",
+  "licenses": {
+    "CC-BY": 2298
+  },
+  "image_types": {
+    "clinical: close-up": 2298
+  },
+  "diagnosis_counts": {
+    "Basal cell carcinoma": 845,
+    "Solar or actinic keratosis": 730,
+    "Nevus": 244,
+    "Seborrheic keratosis": 235,
+    "Squamous cell carcinoma, NOS": 192,
+    "Melanoma, NOS": 52
+  },
+  "lesion_type_counts": {
+    "nevus": 244,
+    "benign_keratosis": 235,
+    "actinic_keratosis": 730,
+    "basal_cell_carcinoma": 845,
+    "squamous_cell_carcinoma": 192,
+    "melanoma": 52,
+    "vascular": 0,
+    "dermatofibroma": 0
+  },
+  "triage_counts": {
+    "benign": 479,
+    "indeterminate": 730,
+    "malignant": 1089
+  },
+  "malignancy_counts": {
+    "Benign": 479,
+    "Indeterminate": 730,
+    "Malignant": 1089
+  },
+  "fitzpatrick_counts": {
+    "I": 153,
+    "II": 876,
+    "III": 392,
+    "IV": 62,
+    "V": 10,
+    "VI": 1,
+    "unrecorded": 804
+  },
+  "field_coverage": {
+    "anatom_site_1": 2298,
+    "diagnosis_1": 2298,
+    "diagnosis_2": 2298,
+    "diagnosis_3": 2298,
+    "diagnosis_confirm_type": 2298,
+    "age_approx": 2298,
+    "lesion_id": 2298,
+    "patient_id": 2298,
+    "anatom_site_2": 2106,
+    "fitzpatrick_skin_type": 1494,
+    "sex": 1494,
+    "clin_size_long_diam_mm": 1490,
+    "anatom_site_3": 1158,
+    "anatom_site_4": 181,
+    "anatom_site_special": 165,
+    "anatom_site_5": 23
+  },
+  "resolution": {
+    "n_with_dims": 2298,
+    "width_min": 147,
+    "width_median": 780,
+    "width_max": 3474
+  },
+  "total_bytes": 230324493,
+  "collection": "pad_ufes_20"
+}

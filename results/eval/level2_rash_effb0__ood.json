@@ -1,0 +1,30 @@
+{
+  "run": "level2_rash_effb0",
+  "fitted_on_train_of": [
+    "level2_rash"
+  ],
+  "keep_target": 0.95,
+  "threshold": 3191.3912393030196,
+  "feature_dim": 1280,
+  "class_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "threshold_rule": "pooled",
+  "val_rejected": 0.050724637681159424,
+  "val_rejected_by_collection": {
+    "level2_rash": 0.050724637681159424
+  },
+  "test_rejected": {
+    "level2_rash": 0.07729468599033816
+  },
+  "not_measured": "share of scars, rashes or non-skin photos caught -- needs a labelled set of non-lesion images"
+}

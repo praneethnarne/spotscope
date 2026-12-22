@@ -1,0 +1,56 @@
+{
+  "macro_f1": 0.26777795981964414,
+  "stage": "full",
+  "epoch": 1,
+  "report": {
+    "accuracy": 0.6325228791691375,
+    "macro_precision": 0.33801864982872504,
+    "macro_recall": 0.525709319427731,
+    "macro_f1": 0.26777795981964414,
+    "weighted_recall": 0.6325228791691375,
+    "weighted_f1": 0.7740256716830463,
+    "n": 62393,
+    "per_class": {
+      "benign": {
+        "precision": 0.9994170574071727,
+        "recall": 0.6326835138387485,
+        "f1": 0.7748477107486736,
+        "support": 62325
+      },
+      "indeterminate": {
+        "precision": 0.0003776256785461411,
+        "recall": 0.4444444444444444,
+        "f1": 0.0007546101966702824,
+        "support": 18
+      },
+      "malignant": {
+        "precision": 0.01426126640045636,
+        "recall": 0.5,
+        "f1": 0.027731558513588467,
+        "support": 50
+      }
+    },
+    "confusion_matrix": [
+      [
+        39432,
+        21165,
+        1728
+      ],
+      [
+        10,
+        8,
+        0
+      ],
+      [
+        13,
+        12,
+        25
+      ]
+    ],
+    "class_names": [
+      "benign",
+      "indeterminate",
+      "malignant"
+    ]
+  }
+}

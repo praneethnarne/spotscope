@@ -1,0 +1,59 @@
+{
+  "collection": "ham10000+pad_ufes_20",
+  "target": "lesion_type",
+  "arch": "efficientnet_b0",
+  "epochs_head": 2,
+  "epochs_full": 15,
+  "batch_size": 32,
+  "lr_head": 0.001,
+  "lr_full": 0.0001,
+  "weight_decay": 0.0001,
+  "weighting": "balanced",
+  "label_smoothing": 0.05,
+  "workers": 0,
+  "patience": 5,
+  "seed": 42,
+  "run_name": "joint_effb0_phoneaug_w4",
+  "init_from": "results/runs/ham_effb0_colab/best.pt",
+  "source_weights": "pad_ufes_20=4,ham10000=1",
+  "phone_aug": true,
+  "resume": true,
+  "run_id": "joint_effb0_phoneaug_w4",
+  "device": "cpu",
+  "class_names": [
+    "nevus",
+    "benign_keratosis",
+    "actinic_keratosis",
+    "basal_cell_carcinoma",
+    "squamous_cell_carcinoma",
+    "melanoma",
+    "vascular",
+    "dermatofibroma"
+  ],
+  "n_train": 10058,
+  "n_val": 1971,
+  "sources": {
+    "ham10000": 8401,
+    "pad_ufes_20": 1657
+  },
+  "class_counts": {
+    "nevus": 5746,
+    "benign_keratosis": 1151,
+    "actinic_keratosis": 644,
+    "basal_cell_carcinoma": 1047,
+    "squamous_cell_carcinoma": 294,
+    "melanoma": 939,
+    "vascular": 122,
+    "dermatofibroma": 115
+  },
+  "class_weights": [
+    0.2188,
+    1.0923,
+    1.9523,
+    1.2008,
+    4.2764,
+    1.3389,
+    10.3053,
+    10.9326
+  ]
+}

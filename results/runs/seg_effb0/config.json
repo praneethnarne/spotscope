@@ -1,0 +1,14 @@
+{
+  "run_name": "seg_effb0",
+  "epochs": 8,
+  "lr": 0.0003,
+  "batch_size": 16,
+  "workers": 0,
+  "seed": 42,
+  "init_from": "results/runs/ham_effb0_colab/best.pt",
+  "n_train": 7182,
+  "n_val": 1424,
+  "n_test": 1409,
+  "device": "cpu",
+  "masks": "HAM10000_segmentations_lesion_tschandl (Harvard Dataverse DBW86T, CC BY-NC 4.0)"
+}

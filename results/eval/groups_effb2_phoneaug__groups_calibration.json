@@ -1,0 +1,29 @@
+{
+  "run": "groups_effb2_phoneaug",
+  "task": "group",
+  "temperature": 0.8492,
+  "fitted_on": "val",
+  "target_accuracy_on_answered": 0.8,
+  "threshold": 0.65,
+  "threshold_meets_target_on_val": true,
+  "ece": {
+    "before": {
+      "test": 0.055
+    },
+    "after": {
+      "test": 0.0418
+    }
+  },
+  "val": {
+    "coverage": 0.47315436241610737,
+    "accuracy_on_answered": 0.8031914893617021,
+    "accuracy_if_always_answering": 0.6451342281879194,
+    "n": 1192
+  },
+  "test": {
+    "coverage": 0.47758620689655173,
+    "accuracy_on_answered": 0.8267148014440433,
+    "accuracy_if_always_answering": 0.6474137931034483,
+    "n": 1160
+  }
+}

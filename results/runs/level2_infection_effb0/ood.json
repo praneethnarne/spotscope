@@ -1,0 +1,25 @@
+{
+  "run": "level2_infection_effb0",
+  "fitted_on_train_of": [
+    "level2_infection"
+  ],
+  "keep_target": 0.95,
+  "threshold": 3090.0973076933255,
+  "feature_dim": 1280,
+  "class_indices": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "threshold_rule": "pooled",
+  "val_rejected": 0.05343511450381679,
+  "val_rejected_by_collection": {
+    "level2_infection": 0.05343511450381679
+  },
+  "test_rejected": {
+    "level2_infection": 0.045454545454545456
+  },
+  "not_measured": "share of scars, rashes or non-skin photos caught -- needs a labelled set of non-lesion images"
+}

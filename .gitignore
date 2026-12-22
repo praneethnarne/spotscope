@@ -1,0 +1,26 @@
+# Dataset — never committed (~2.9 GB)
+data/images/
+data/split/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+dist/
+
+.DS_Store
+
+# Downloaded datasets (manifests are committed, images are not)
+data/*/images/
+
+# Training checkpoints (configs, history and reports are committed)
+results/runs/*/best.pt
+results/runs/*/last.pt
+results/runs/*/*.npz
+
+# SCIN raw label tables (re-downloaded by backend/src/data/scin.py)
+data/scin/raw/

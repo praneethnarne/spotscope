@@ -1,0 +1,37 @@
+{
+  "meta": {
+    "run": "pad_fusion_effb0",
+    "baseline": "pad_ft_effb0_phoneaug",
+    "split": "test",
+    "n": 333
+  },
+  "baseline": {
+    "accuracy": 0.8108,
+    "macro_f1": 0.8005,
+    "malignant_recall": 0.908
+  },
+  "fusion": {
+    "accuracy": 0.7988,
+    "macro_f1": 0.7825,
+    "malignant_recall": 0.908
+  },
+  "fusion_answers_shuffled": {
+    "accuracy": 0.7928,
+    "macro_f1": 0.7738,
+    "malignant_recall": 0.908
+  },
+  "fusion_vs_baseline": {
+    "diff": -0.012,
+    "ci95": [
+      -0.045,
+      0.021
+    ],
+    "only_fusion_right": 12,
+    "only_baseline_right": 16,
+    "mcnemar_p": 0.5716
+  },
+  "lesion_type_accuracy": {
+    "baseline": 0.7117,
+    "fusion": 0.6486
+  }
+}

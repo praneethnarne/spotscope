@@ -1,0 +1,96 @@
+{
+  "n_images": 401059,
+  "n_patients": 1042,
+  "n_lesions": 22058,
+  "finest_split_unit": "patient",
+  "licenses": {
+    "CC-BY": 188812,
+    "CC-BY-NC": 183582,
+    "CC-0": 28665
+  },
+  "image_types": {
+    "TBP tile: close-up": 401059
+  },
+  "diagnosis_counts": {
+    "Benign": 399991,
+    "Nevus": 443,
+    "Basal cell carcinoma": 163,
+    "Melanoma in situ": 80,
+    "Atypical melanocytic neoplasm": 64,
+    "Melanoma Invasive": 63,
+    "Seborrheic keratosis": 57,
+    "Squamous cell carcinoma in situ": 49,
+    "Solar or actinic keratosis": 39,
+    "Squamous cell carcinoma, Invasive": 22,
+    "Melanoma, NOS": 13,
+    "Solar lentigo": 12,
+    "Dermatofibroma": 11,
+    "Atypical intraepithelial melanocytic proliferation": 11,
+    "Lichen planus like keratosis": 11,
+    "Verruca": 7,
+    "Lentigo NOS": 5,
+    "Pigmented benign keratosis": 3,
+    "Hemangioma": 3,
+    "Benign adnexal epithelial proliferations - Follicular": 2,
+    "Squamous cell carcinoma, NOS": 2,
+    "Angiofibroma": 2,
+    "Melanoma metastasis": 1,
+    "Trichilemmal or isthmic-catagen or pilar cyst": 1,
+    "Hidradenoma": 1,
+    "Scar": 1,
+    "Fibroepithelial polyp": 1,
+    "Cysts": 1
+  },
+  "lesion_type_counts": {
+    "nevus": 443,
+    "benign_keratosis": 83,
+    "actinic_keratosis": 39,
+    "basal_cell_carcinoma": 163,
+    "squamous_cell_carcinoma": 73,
+    "melanoma": 157,
+    "vascular": 3,
+    "dermatofibroma": 15
+  },
+  "triage_counts": {
+    "benign": 400552,
+    "indeterminate": 114,
+    "malignant": 393
+  },
+  "malignancy_counts": {
+    "Malignant": 393,
+    "Indeterminate": 114,
+    "Benign": 400552
+  },
+  "fitzpatrick_counts": {
+    "unrecorded": 401059
+  },
+  "field_coverage": {
+    "diagnosis_1": 401059,
+    "clin_size_long_diam_mm": 401059,
+    "tbp_tile_type": 401059,
+    "patient_id": 401059,
+    "age_approx": 398261,
+    "anatom_site_1": 395303,
+    "sex": 389542,
+    "anatom_site_2": 255460,
+    "acquisition_day": 206773,
+    "anatom_site_3": 146253,
+    "concomitant_biopsy": 41305,
+    "diagnosis_confirm_type": 29672,
+    "lesion_id": 22058,
+    "diagnosis_2": 1068,
+    "diagnosis_3": 1065,
+    "diagnosis_4": 551,
+    "mel_thick_mm": 63,
+    "mel_mitotic_index": 53,
+    "diagnosis_5": 1
+  },
+  "resolution": {
+    "n_with_dims": 401059,
+    "width_min": 41,
+    "width_median": 131,
+    "width_max": 269
+  },
+  "total_bytes": 1136624663,
+  "collection": "isic2024"
+}

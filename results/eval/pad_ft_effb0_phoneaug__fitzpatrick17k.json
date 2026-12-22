@@ -1,0 +1,102 @@
+{
+ "run": "pad_ft_effb0_phoneaug",
+ "licence": "CC BY-NC-SA 3.0 (labels)",
+ "rows_selected": 4320,
+ "images_fetched": 1043,
+ "images_unreachable": 3277,
+ "all": {
+  "n": 1043,
+  "n_malignant": 674,
+  "n_benign": 369,
+  "malignant_recall": 0.663,
+  "benign_recall": 0.48,
+  "malignant_called_indeterminate": 0.128,
+  "accuracy_2class": 0.598
+ },
+ "by_fitzpatrick": {
+  "type_1": {
+   "n": 70,
+   "n_malignant": 61,
+   "n_benign": 9,
+   "malignant_recall": 0.803,
+   "benign_recall": 0.444,
+   "malignant_called_indeterminate": 0.098,
+   "accuracy_2class": 0.757
+  },
+  "type_2": {
+   "n": 240,
+   "n_malignant": 166,
+   "n_benign": 74,
+   "malignant_recall": 0.777,
+   "benign_recall": 0.514,
+   "malignant_called_indeterminate": 0.12,
+   "accuracy_2class": 0.696
+  },
+  "type_3": {
+   "n": 317,
+   "n_malignant": 196,
+   "n_benign": 121,
+   "malignant_recall": 0.602,
+   "benign_recall": 0.43,
+   "malignant_called_indeterminate": 0.133,
+   "accuracy_2class": 0.536
+  },
+  "type_4": {
+   "n": 279,
+   "n_malignant": 158,
+   "n_benign": 121,
+   "malignant_recall": 0.608,
+   "benign_recall": 0.438,
+   "malignant_called_indeterminate": 0.152,
+   "accuracy_2class": 0.534
+  },
+  "type_5": {
+   "n": 115,
+   "n_malignant": 76,
+   "n_benign": 39,
+   "malignant_recall": 0.553,
+   "benign_recall": 0.692,
+   "malignant_called_indeterminate": 0.118,
+   "accuracy_2class": 0.6
+  },
+  "type_6": {
+   "n": 22,
+   "n_malignant": 17,
+   "n_benign": 5,
+   "malignant_recall": 0.765,
+   "benign_recall": 0.6,
+   "malignant_called_indeterminate": 0.059,
+   "accuracy_2class": 0.727
+  }
+ },
+ "by_group": {
+  "I-II": {
+   "n": 310,
+   "n_malignant": 227,
+   "n_benign": 83,
+   "malignant_recall": 0.784,
+   "benign_recall": 0.506,
+   "malignant_called_indeterminate": 0.115,
+   "accuracy_2class": 0.71
+  },
+  "III-IV": {
+   "n": 596,
+   "n_malignant": 354,
+   "n_benign": 242,
+   "malignant_recall": 0.605,
+   "benign_recall": 0.434,
+   "malignant_called_indeterminate": 0.141,
+   "accuracy_2class": 0.535
+  },
+  "V-VI": {
+   "n": 137,
+   "n_malignant": 93,
+   "n_benign": 44,
+   "malignant_recall": 0.591,
+   "benign_recall": 0.682,
+   "malignant_called_indeterminate": 0.108,
+   "accuracy_2class": 0.62
+  }
+ },
+ "caveat": "atlas photos, different domain from PAD; compare across skin types, not with PAD numbers; groups with fewer than 30 malignant are indicative only"
+}

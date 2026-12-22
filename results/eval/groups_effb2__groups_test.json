@@ -1,0 +1,222 @@
+{
+  "accuracy": 0.6939655172413793,
+  "macro_precision": 0.49066962135711767,
+  "macro_recall": 0.4964866615001654,
+  "macro_f1": 0.493160356594253,
+  "weighted_recall": 0.6939655172413793,
+  "weighted_f1": 0.6967012002553106,
+  "n": 1160,
+  "per_class": {
+    "spot_growth": {
+      "precision": 0.967741935483871,
+      "recall": 0.9455587392550143,
+      "f1": 0.9565217391304349,
+      "support": 349
+    },
+    "rash": {
+      "precision": 0.7301293900184843,
+      "recall": 0.7274401473296501,
+      "f1": 0.7287822878228783,
+      "support": 543
+    },
+    "infection": {
+      "precision": 0.32967032967032966,
+      "recall": 0.33707865168539325,
+      "f1": 0.3333333333333333,
+      "support": 178
+    },
+    "bite_sting": {
+      "precision": 0.2,
+      "recall": 0.203125,
+      "f1": 0.20155038759689922,
+      "support": 64
+    },
+    "wound_scar": {
+      "precision": 0.22580645161290322,
+      "recall": 0.2692307692307692,
+      "f1": 0.2456140350877193,
+      "support": 26
+    }
+  },
+  "confusion_matrix": [
+    [
+      330,
+      12,
+      4,
+      1,
+      2
+    ],
+    [
+      5,
+      395,
+      102,
+      26,
+      15
+    ],
+    [
+      1,
+      88,
+      60,
+      24,
+      5
+    ],
+    [
+      1,
+      35,
+      13,
+      13,
+      2
+    ],
+    [
+      4,
+      11,
+      3,
+      1,
+      7
+    ]
+  ],
+  "class_names": [
+    "spot_growth",
+    "rash",
+    "infection",
+    "bite_sting",
+    "wound_scar"
+  ],
+  "bootstrap_95ci": {
+    "n_resamples": 1000,
+    "overall": {
+      "accuracy": [
+        0.6681,
+        0.7198
+      ],
+      "macro_f1": [
+        0.4514,
+        0.5301
+      ],
+      "macro_recall": [
+        0.453,
+        0.5399
+      ]
+    },
+    "per_class_recall": {
+      "spot_growth": [
+        0.9224,
+        0.9694
+      ],
+      "rash": [
+        0.6893,
+        0.7651
+      ],
+      "infection": [
+        0.2748,
+        0.4105
+      ],
+      "bite_sting": [
+        0.1077,
+        0.3016
+      ],
+      "wound_scar": [
+        0.0999,
+        0.4349
+      ]
+    }
+  },
+  "low_support_classes": [
+    "wound_scar"
+  ],
+  "scin_only": {
+    "accuracy": 0.5755743651753326,
+    "macro_precision": 0.317537167573365,
+    "macro_recall": 0.3198749136491625,
+    "macro_f1": 0.31824829380017594,
+    "weighted_recall": 0.5755743651753326,
+    "weighted_f1": 0.5758803553023764,
+    "n": 827,
+    "per_class": {
+      "spot_growth": {
+        "precision": 0.08333333333333333,
+        "recall": 0.0625,
+        "f1": 0.07142857142857144,
+        "support": 16
+      },
+      "rash": {
+        "precision": 0.7314814814814815,
+        "recall": 0.7274401473296501,
+        "f1": 0.7294552169898431,
+        "support": 543
+      },
+      "infection": {
+        "precision": 0.3314917127071823,
+        "recall": 0.33707865168539325,
+        "f1": 0.3342618384401114,
+        "support": 178
+      },
+      "bite_sting": {
+        "precision": 0.2,
+        "recall": 0.203125,
+        "f1": 0.20155038759689922,
+        "support": 64
+      },
+      "wound_scar": {
+        "precision": 0.2413793103448276,
+        "recall": 0.2692307692307692,
+        "f1": 0.2545454545454545,
+        "support": 26
+      }
+    },
+    "confusion_matrix": [
+      [
+        1,
+        11,
+        3,
+        1,
+        0
+      ],
+      [
+        5,
+        395,
+        102,
+        26,
+        15
+      ],
+      [
+        1,
+        88,
+        60,
+        24,
+        5
+      ],
+      [
+        1,
+        35,
+        13,
+        13,
+        2
+      ],
+      [
+        4,
+        11,
+        3,
+        1,
+        7
+      ]
+    ],
+    "class_names": [
+      "spot_growth",
+      "rash",
+      "infection",
+      "bite_sting",
+      "wound_scar"
+    ]
+  },
+  "meta": {
+    "run": "groups_effb2",
+    "trained_on": "groups",
+    "trained_target": "group",
+    "evaluated_on": "groups",
+    "split": "test",
+    "collapsed_to_triage": false,
+    "cross_domain": false,
+    "arch": "efficientnet_b2"
+  }
+}

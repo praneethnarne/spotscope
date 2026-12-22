@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "run": "ham_effb0_colab",
+    "split": "test",
+    "n": 1409,
+    "masks": "HAM10000 own lesion masks (Tschandl), resize+centre-crop like the model input",
+    "target": "predicted lesion type; sensitivity check uses 2nd-ranked type"
+  },
+  "energy_in_mask": {
+    "mean": 0.5084,
+    "ci95": [
+      0.4947,
+      0.5216
+    ]
+  },
+  "mask_area_share": {
+    "mean": 0.4201
+  },
+  "energy_minus_area": {
+    "mean": 0.0883,
+    "ci95": [
+      0.0814,
+      0.095
+    ],
+    "share_images_above_area": 0.7544
+  },
+  "iou_half_peak": {
+    "mean": 0.3161,
+    "median": 0.3019,
+    "ci95": [
+      0.3062,
+      0.3257
+    ]
+  },
+  "pointing_game": 0.8268,
+  "class_sensitivity": {
+    "mean_corr_top_vs_second": -0.0229,
+    "share_corr_above_0.95": 0.0007
+  }
+}

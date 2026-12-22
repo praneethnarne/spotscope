@@ -1,0 +1,15 @@
+{
+ "split": "test",
+ "n": 333,
+ "mask_area_share_quantiles": {
+  "p05": 0.0706,
+  "p25": 0.1602,
+  "p50": 0.2707,
+  "p75": 0.4438,
+  "p95": 0.8508
+ },
+ "share_empty_mask(<0.5%)": 0.0,
+ "share_nearly_whole_frame(>80%)": 0.069,
+ "share_touching_border": 0.213,
+ "note": "No PAD masks exist; outline quality is judged from results/figures/seg_on_pad_grid.png only."
+}

@@ -1,0 +1,139 @@
+{
+  "accuracy": 0.44696969696969696,
+  "macro_precision": 0.3744493528636751,
+  "macro_recall": 0.39211134211134213,
+  "macro_f1": 0.3617250686519516,
+  "weighted_recall": 0.44696969696969696,
+  "weighted_f1": 0.4413375372006489,
+  "n": 132,
+  "per_class": {
+    "Folliculitis": {
+      "precision": 0.6727272727272727,
+      "recall": 0.7115384615384616,
+      "f1": 0.6915887850467289,
+      "support": 52
+    },
+    "Tinea": {
+      "precision": 0.4666666666666667,
+      "recall": 0.1891891891891892,
+      "f1": 0.2692307692307693,
+      "support": 37
+    },
+    "Impetigo": {
+      "precision": 0.34782608695652173,
+      "recall": 0.6153846153846154,
+      "f1": 0.4444444444444444,
+      "support": 13
+    },
+    "Herpes Simplex": {
+      "precision": 0.09090909090909091,
+      "recall": 0.16666666666666666,
+      "f1": 0.11764705882352942,
+      "support": 12
+    },
+    "Herpes Zoster": {
+      "precision": 0.29411764705882354,
+      "recall": 0.2777777777777778,
+      "f1": 0.28571428571428575,
+      "support": 18
+    }
+  },
+  "confusion_matrix": [
+    [
+      37,
+      4,
+      5,
+      3,
+      3
+    ],
+    [
+      14,
+      7,
+      1,
+      6,
+      9
+    ],
+    [
+      0,
+      3,
+      8,
+      2,
+      0
+    ],
+    [
+      1,
+      1,
+      8,
+      2,
+      0
+    ],
+    [
+      3,
+      0,
+      1,
+      9,
+      5
+    ]
+  ],
+  "class_names": [
+    "Folliculitis",
+    "Tinea",
+    "Impetigo",
+    "Herpes Simplex",
+    "Herpes Zoster"
+  ],
+  "bootstrap_95ci": {
+    "n_resamples": 1000,
+    "overall": {
+      "accuracy": [
+        0.3636,
+        0.5303
+      ],
+      "macro_f1": [
+        0.2783,
+        0.4362
+      ],
+      "macro_recall": [
+        0.3066,
+        0.4794
+      ]
+    },
+    "per_class_recall": {
+      "Folliculitis": [
+        0.5962,
+        0.8421
+      ],
+      "Tinea": [
+        0.069,
+        0.3226
+      ],
+      "Impetigo": [
+        0.3333,
+        0.8667
+      ],
+      "Herpes Simplex": [
+        0.0,
+        0.4286
+      ],
+      "Herpes Zoster": [
+        0.0667,
+        0.5
+      ]
+    }
+  },
+  "low_support_classes": [
+    "Impetigo",
+    "Herpes Simplex",
+    "Herpes Zoster"
+  ],
+  "meta": {
+    "run": "level2_infection_effb0",
+    "trained_on": "level2_infection",
+    "trained_target": "level2",
+    "evaluated_on": "level2_infection",
+    "split": "test",
+    "collapsed_to_triage": false,
+    "cross_domain": false,
+    "arch": "efficientnet_b0"
+  }
+}

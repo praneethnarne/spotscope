@@ -1,0 +1,29 @@
+{
+  "run": "groups_effb2_sqrt",
+  "task": "group",
+  "temperature": 0.9959,
+  "fitted_on": "val",
+  "target_accuracy_on_answered": 0.8,
+  "threshold": 0.57,
+  "threshold_meets_target_on_val": true,
+  "ece": {
+    "before": {
+      "test": 0.0405
+    },
+    "after": {
+      "test": 0.0411
+    }
+  },
+  "val": {
+    "coverage": 0.6703020134228188,
+    "accuracy_on_answered": 0.8022528160200251,
+    "accuracy_if_always_answering": 0.6954697986577181,
+    "n": 1192
+  },
+  "test": {
+    "coverage": 0.6887931034482758,
+    "accuracy_on_answered": 0.7897371714643304,
+    "accuracy_if_always_answering": 0.6801724137931034,
+    "n": 1160
+  }
+}

@@ -1,0 +1,22 @@
+{
+ "run": "pad_ft_effb0_phoneaug",
+ "n": 333,
+ "calibration": "200 validation images, minmax",
+ "variants": {
+  "fp32": {
+   "size_mb": 16.06,
+   "latency_ms_median": 6.24,
+   "accuracy": 0.8108,
+   "macro_f1": 0.8005,
+   "malignant_recall": 0.908
+  },
+  "int8_static": {
+   "size_mb": 4.9,
+   "latency_ms_median": 6.04,
+   "accuracy": 0.4775,
+   "macro_f1": 0.397,
+   "malignant_recall": 0.5521
+  }
+ },
+ "triage_argmax_agreement": 0.5195
+}

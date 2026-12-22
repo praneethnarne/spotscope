@@ -1,0 +1,49 @@
+{
+  "collection": "groups",
+  "target": "group",
+  "level2_group": null,
+  "arch": "efficientnet_b2",
+  "epochs_head": 2,
+  "epochs_full": 25,
+  "batch_size": 32,
+  "lr_head": 0.001,
+  "lr_full": 0.0001,
+  "weight_decay": 0.0001,
+  "weighting": "sqrt",
+  "label_smoothing": 0.05,
+  "workers": 0,
+  "patience": 8,
+  "seed": 42,
+  "run_name": "groups_effb2_sqrt",
+  "init_from": null,
+  "source_weights": null,
+  "phone_aug": false,
+  "fusion": false,
+  "resume": true,
+  "run_id": "groups_effb2_sqrt",
+  "device": "cpu",
+  "class_names": [
+    "spot_growth",
+    "rash",
+    "infection",
+    "bite_sting",
+    "wound_scar"
+  ],
+  "n_train": 5825,
+  "n_val": 1192,
+  "sources": null,
+  "class_counts": {
+    "spot_growth": 1751,
+    "rash": 2748,
+    "infection": 904,
+    "bite_sting": 271,
+    "wound_scar": 151
+  },
+  "class_weights": [
+    0.8157,
+    0.6511,
+    1.1352,
+    2.0734,
+    2.7776
+  ]
+}

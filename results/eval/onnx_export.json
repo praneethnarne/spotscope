@@ -1,0 +1,31 @@
+{
+  "runtime": "onnxruntime CPU",
+  "runs": [
+    {
+      "run": "pad_ft_effb0_phoneaug",
+      "arch": "efficientnet_b0",
+      "onnx_mb": 16.06,
+      "opset": 17,
+      "dynamic_batch": true,
+      "images_checked": 64,
+      "max_abs_logit_diff": 2.765655517578125e-05,
+      "max_abs_softmax_diff": 7.152557373046875e-06,
+      "argmax_agrees_on_all": true,
+      "onnx_latency_ms_median": 3.95,
+      "onnx_latency_ms_p90": 4.33
+    },
+    {
+      "run": "pad_ft_mbv3s_phoneaug",
+      "arch": "mobilenet_v3_small",
+      "onnx_mb": 6.11,
+      "opset": 17,
+      "dynamic_batch": true,
+      "images_checked": 64,
+      "max_abs_logit_diff": 2.0265579223632812e-05,
+      "max_abs_softmax_diff": 5.602836608886719e-06,
+      "argmax_agrees_on_all": true,
+      "onnx_latency_ms_median": 0.91,
+      "onnx_latency_ms_p90": 0.97
+    }
+  ]
+}

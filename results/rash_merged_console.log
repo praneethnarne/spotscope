@@ -1,0 +1,79 @@
+Level2Dataset[rash_merged/val]: 2 listed image(s) not on disk, skipped
+run level2_rash_effb0_merged on cpu
+  train 2283  val 431  classes ['Eczema', 'Contact dermatitis', 'Urticaria', 'Psoriasis', 'Dermatitis, NOS', 'Drug Rash', 'Acne', 'Pigmented purpuric eruption', 'Pityriasis rosea']
+--resume given but no last.pt found; starting fresh
+stage 1: frozen backbone, head only
+  [head] epoch  1/2  loss 2.2816  val_acc 0.1183  val_macroF1 0.1313  (76s)
+  [head] epoch  2/2  loss 2.1838  val_acc 0.1856  val_macroF1 0.1754  (74s)
+stage 2: full fine-tune
+  [full] epoch  1/15  loss 2.1050  val_acc 0.2042  val_macroF1 0.1872  (174s)
+  [full] epoch  2/15  loss 1.9716  val_acc 0.2042  val_macroF1 0.1950  (175s)
+  [full] epoch  3/15  loss 1.8698  val_acc 0.2111  val_macroF1 0.2083  (175s)
+  [full] epoch  4/15  loss 1.7936  val_acc 0.2459  val_macroF1 0.2618  (175s)
+  [full] epoch  5/15  loss 1.6787  val_acc 0.2367  val_macroF1 0.2474  (174s)
+  [full] epoch  6/15  loss 1.6027  val_acc 0.2436  val_macroF1 0.2636  (176s)
+  [full] epoch  7/15  loss 1.5385  val_acc 0.2251  val_macroF1 0.2512  (171s)
+  [full] epoch  8/15  loss 1.4731  val_acc 0.2506  val_macroF1 0.2653  (174s)
+  [full] epoch  9/15  loss 1.4540  val_acc 0.2459  val_macroF1 0.2734  (174s)
+  [full] epoch 10/15  loss 1.3646  val_acc 0.2529  val_macroF1 0.2764  (180s)
+  [full] epoch 11/15  loss 1.3569  val_acc 0.2483  val_macroF1 0.2646  (175s)
+  [full] epoch 12/15  loss 1.3417  val_acc 0.2483  val_macroF1 0.2674  (176s)
+  [full] epoch 13/15  loss 1.3484  val_acc 0.2668  val_macroF1 0.2781  (172s)
+  [full] epoch 14/15  loss 1.3134  val_acc 0.2575  val_macroF1 0.2713  (173s)
+  [full] epoch 15/15  loss 1.3146  val_acc 0.2645  val_macroF1 0.2754  (176s)
+
+best: stage=full epoch=13 val macro F1=0.2781
+class                      prec  recall     f1  support
+-------------------------------------------------------
+Eczema                    0.638   0.208  0.314      144
+Contact dermatitis        0.311   0.194  0.239       98
+Urticaria                 0.267   0.185  0.218       65
+Psoriasis                 0.207   0.429  0.279       28  <- low support
+Dermatitis, NOS           0.047   0.143  0.071       21  <- low support
+Drug Rash                 0.162   0.273  0.203       22  <- low support
+Acne                      0.548   0.810  0.654       21  <- low support
+Pigmented purpuric eruption  0.208   0.500  0.294       20  <- low support
+Pityriasis rosea          0.150   0.500  0.231       12  <- low support
+-------------------------------------------------------
+accuracy                                0.267      431
+macro f1                                0.278
+weighted f1                             0.276
+
+artifacts in results/runs/level2_rash_effb0_merged/
+in-domain: trained on level2_rash_merged, evaluated on level2_rash_merged/test
+
+class                      prec  recall     f1  support
+-------------------------------------------------------
+Eczema                    0.518   0.210  0.299      138
+Contact dermatitis        0.377   0.222  0.280      117
+Urticaria                 0.519   0.384  0.441       73
+Psoriasis                 0.208   0.400  0.274       25  <- low support
+Dermatitis, NOS           0.070   0.208  0.105       24  <- low support
+Drug Rash                 0.167   0.200  0.182       15  <- low support
+Acne                      0.389   0.500  0.438       14  <- low support
+Pigmented purpuric eruption  0.207   0.571  0.304       21  <- low support
+Pityriasis rosea          0.167   0.615  0.262       13  <- low support
+-------------------------------------------------------
+accuracy                                0.291      440
+macro f1                                0.287
+weighted f1                             0.305
+
+95% CI  accuracy [0.25, 0.3295]  macro F1 [0.2375, 0.331]
+
+low support (<30 examples), treat these as indicative only: Psoriasis, Dermatitis, NOS, Drug Rash, Acne, Pigmented purpuric eruption, Pityriasis rosea
+
+wrote results\eval\level2_rash_effb0_merged__level2_rash_merged_test.json
+Level2Dataset[rash_merged/val]: 2 listed image(s) not on disk, skipped
+temperature T = 1.270; ECE (test) 0.091 -> 0.079
+threshold = 0.75, chosen on val for >= 80% accuracy on answered
+TEST n=440: answers 2.3%, accuracy on answered 0.5, accuracy if always answering 0.291
+
+wrote results/runs/level2_rash_effb0_merged/calibration.json
+fitted on training images of: pad_ufes_20
+threshold set so 95% of validation images pass (actual: 94.8%)
+  pad_ufes_20    test images flagged as unfamiliar: 3.9%
+  ham10000       test images flagged as unfamiliar: 43.0%
+  scars / rashes / non-skin caught: NOT MEASURED (no labelled non-lesion set)
+
+wrote results/runs/level2_rash_effb0_merged/ood.npz and ood.json
+ALL_DONE

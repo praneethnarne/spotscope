@@ -1,0 +1,78 @@
+{
+  "machine": {
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "threads": 8,
+    "torch": "2.15.0+cpu",
+    "os": "Windows-11-10.0.26300-SP0"
+  },
+  "batch_size": 1,
+  "warmup_passes": 10,
+  "runs": [
+    {
+      "run": "pad_ft_effb0_phoneaug",
+      "arch": "efficientnet_b0",
+      "parameters": 4017796,
+      "best_pt_mb": 15.59,
+      "input_size": 224,
+      "latency_ms_median": 12.82,
+      "latency_ms_p90": 16.5,
+      "timed_passes": 50,
+      "onnx_latency_ms_median": 3.95,
+      "onnx_latency_ms_p90": 4.33,
+      "onnx_mb": 16.06
+    },
+    {
+      "run": "pad_ft_mbv3s_phoneaug",
+      "arch": "mobilenet_v3_small",
+      "parameters": 1526056,
+      "best_pt_mb": 5.94,
+      "input_size": 224,
+      "latency_ms_median": 4.7,
+      "latency_ms_p90": 4.97,
+      "timed_passes": 50,
+      "onnx_latency_ms_median": 0.91,
+      "onnx_latency_ms_p90": 0.97,
+      "onnx_mb": 6.11
+    },
+    {
+      "run": "pad_ft_r18_phoneaug",
+      "arch": "resnet18",
+      "parameters": 11180616,
+      "best_pt_mb": 42.72,
+      "input_size": 224,
+      "latency_ms_median": 14.07,
+      "latency_ms_p90": 14.66,
+      "timed_passes": 50
+    },
+    {
+      "run": "joint_effb0_phoneaug_w4",
+      "arch": "efficientnet_b0",
+      "parameters": 4017796,
+      "best_pt_mb": 15.59,
+      "input_size": 224,
+      "latency_ms_median": 12.03,
+      "latency_ms_p90": 13.23,
+      "timed_passes": 50
+    },
+    {
+      "run": "pad_ft_effb2_phoneaug",
+      "arch": "efficientnet_b2",
+      "parameters": 7712266,
+      "best_pt_mb": 29.82,
+      "input_size": 224,
+      "latency_ms_median": 18.26,
+      "latency_ms_p90": 18.96,
+      "timed_passes": 50
+    },
+    {
+      "run": "pad_ft_effb3_phoneaug",
+      "arch": "efficientnet_b3",
+      "parameters": 10708528,
+      "best_pt_mb": 41.35,
+      "input_size": 224,
+      "latency_ms_median": 23.64,
+      "latency_ms_p90": 24.85,
+      "timed_passes": 50
+    }
+  ]
+}

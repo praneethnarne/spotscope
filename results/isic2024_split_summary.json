@@ -1,0 +1,67 @@
+{
+  "split_unit": "patient",
+  "seed": 42,
+  "n_images": 401059,
+  "splits": {
+    "test": {
+      "n_images": 57620,
+      "share": 0.1437,
+      "n_groups": 148,
+      "triage": {
+        "benign": 57536,
+        "malignant": 72,
+        "indeterminate": 12
+      },
+      "lesion_type": {
+        "unmapped": 57482,
+        "nevus": 54,
+        "melanoma": 35,
+        "basal_cell_carcinoma": 24,
+        "squamous_cell_carcinoma": 13,
+        "benign_keratosis": 9,
+        "actinic_keratosis": 2,
+        "dermatofibroma": 1
+      }
+    },
+    "train": {
+      "n_images": 281046,
+      "share": 0.7008,
+      "n_groups": 745,
+      "triage": {
+        "benign": 280691,
+        "malignant": 271,
+        "indeterminate": 84
+      },
+      "lesion_type": {
+        "unmapped": 280349,
+        "nevus": 313,
+        "basal_cell_carcinoma": 121,
+        "melanoma": 96,
+        "benign_keratosis": 62,
+        "squamous_cell_carcinoma": 54,
+        "actinic_keratosis": 34,
+        "dermatofibroma": 14,
+        "vascular": 3
+      }
+    },
+    "val": {
+      "n_images": 62393,
+      "share": 0.1556,
+      "n_groups": 149,
+      "triage": {
+        "benign": 62325,
+        "malignant": 50,
+        "indeterminate": 18
+      },
+      "lesion_type": {
+        "unmapped": 62252,
+        "nevus": 76,
+        "melanoma": 26,
+        "basal_cell_carcinoma": 18,
+        "benign_keratosis": 12,
+        "squamous_cell_carcinoma": 6,
+        "actinic_keratosis": 3
+      }
+    }
+  }
+}

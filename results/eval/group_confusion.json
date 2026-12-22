@@ -1,0 +1,188 @@
+[
+ {
+  "run": "groups_effb2",
+  "n": 1160,
+  "accuracy": 0.694,
+  "class_names": [
+   "spot_growth",
+   "rash",
+   "infection",
+   "bite_sting",
+   "wound_scar"
+  ],
+  "confusion_matrix": [
+   [
+    330,
+    12,
+    4,
+    1,
+    2
+   ],
+   [
+    5,
+    395,
+    102,
+    26,
+    15
+   ],
+   [
+    1,
+    88,
+    60,
+    24,
+    5
+   ],
+   [
+    1,
+    35,
+    13,
+    13,
+    2
+   ],
+   [
+    4,
+    11,
+    3,
+    1,
+    7
+   ]
+  ],
+  "recall": {
+   "spot_growth": 0.946,
+   "rash": 0.727,
+   "infection": 0.337,
+   "bite_sting": 0.203,
+   "wound_scar": 0.269
+  },
+  "worst_pairs": [
+   {
+    "true": "bite_sting",
+    "predicted": "rash",
+    "count": 35,
+    "share_of_true": 0.547,
+    "true_support": 64
+   },
+   {
+    "true": "infection",
+    "predicted": "rash",
+    "count": 88,
+    "share_of_true": 0.494,
+    "true_support": 178
+   },
+   {
+    "true": "wound_scar",
+    "predicted": "rash",
+    "count": 11,
+    "share_of_true": 0.423,
+    "true_support": 26
+   },
+   {
+    "true": "bite_sting",
+    "predicted": "infection",
+    "count": 13,
+    "share_of_true": 0.203,
+    "true_support": 64
+   },
+   {
+    "true": "rash",
+    "predicted": "infection",
+    "count": 102,
+    "share_of_true": 0.188,
+    "true_support": 543
+   }
+  ]
+ },
+ {
+  "run": "groups_effb0",
+  "n": 1160,
+  "accuracy": 0.6103,
+  "class_names": [
+   "spot_growth",
+   "rash",
+   "infection",
+   "bite_sting",
+   "wound_scar"
+  ],
+  "confusion_matrix": [
+   [
+    332,
+    6,
+    6,
+    4,
+    1
+   ],
+   [
+    13,
+    270,
+    128,
+    79,
+    53
+   ],
+   [
+    5,
+    46,
+    80,
+    33,
+    14
+   ],
+   [
+    2,
+    12,
+    28,
+    14,
+    8
+   ],
+   [
+    2,
+    2,
+    9,
+    1,
+    12
+   ]
+  ],
+  "recall": {
+   "spot_growth": 0.951,
+   "rash": 0.497,
+   "infection": 0.449,
+   "bite_sting": 0.219,
+   "wound_scar": 0.462
+  },
+  "worst_pairs": [
+   {
+    "true": "bite_sting",
+    "predicted": "infection",
+    "count": 28,
+    "share_of_true": 0.438,
+    "true_support": 64
+   },
+   {
+    "true": "wound_scar",
+    "predicted": "infection",
+    "count": 9,
+    "share_of_true": 0.346,
+    "true_support": 26
+   },
+   {
+    "true": "infection",
+    "predicted": "rash",
+    "count": 46,
+    "share_of_true": 0.258,
+    "true_support": 178
+   },
+   {
+    "true": "rash",
+    "predicted": "infection",
+    "count": 128,
+    "share_of_true": 0.236,
+    "true_support": 543
+   },
+   {
+    "true": "bite_sting",
+    "predicted": "rash",
+    "count": 12,
+    "share_of_true": 0.188,
+    "true_support": 64
+   }
+  ]
+ }
+]

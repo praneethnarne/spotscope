@@ -1,0 +1,48 @@
+{
+  "collection": "level2_infection",
+  "target": "level2",
+  "level2_group": "infection",
+  "arch": "efficientnet_b0",
+  "epochs_head": 2,
+  "epochs_full": 15,
+  "batch_size": 32,
+  "lr_head": 0.001,
+  "lr_full": 0.0001,
+  "weight_decay": 0.0001,
+  "weighting": "balanced",
+  "label_smoothing": 0.05,
+  "workers": 0,
+  "patience": 5,
+  "seed": 42,
+  "run_name": "level2_infection_effb0",
+  "init_from": null,
+  "source_weights": null,
+  "phone_aug": true,
+  "resume": true,
+  "run_id": "level2_infection_effb0",
+  "device": "cpu",
+  "class_names": [
+    "Folliculitis",
+    "Tinea",
+    "Impetigo",
+    "Herpes Simplex",
+    "Herpes Zoster"
+  ],
+  "n_train": 629,
+  "n_val": 131,
+  "sources": null,
+  "class_counts": {
+    "Folliculitis": 212,
+    "Tinea": 147,
+    "Impetigo": 100,
+    "Herpes Simplex": 87,
+    "Herpes Zoster": 83
+  },
+  "class_weights": [
+    0.5934,
+    0.8558,
+    1.258,
+    1.446,
+    1.5157
+  ]
+}

@@ -1,0 +1,19 @@
+{
+ "run": "pad_ft_effb0_phoneaug",
+ "threshold": 0.64,
+ "dtd_textures": {
+  "n": 600,
+  "raw_ood": 0.948,
+  "gated_unfamiliar": 0.18,
+  "abstained": 0.258,
+  "answered": 0.742
+ },
+ "pad_test_lesions_control": {
+  "n": 333,
+  "raw_ood": 0.036,
+  "gated_unfamiliar": 0.006,
+  "abstained": 0.129,
+  "answered": 0.871
+ },
+ "note": "Textures are a proxy for non-skin images only; see docstring."
+}

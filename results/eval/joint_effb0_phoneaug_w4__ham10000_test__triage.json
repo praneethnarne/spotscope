@@ -1,0 +1,95 @@
+{
+  "accuracy": 0.8586956521739131,
+  "macro_precision": 0.5718890054491943,
+  "macro_recall": 0.6363459774975683,
+  "macro_f1": 0.5963454170350722,
+  "weighted_recall": 0.8586956521739131,
+  "weighted_f1": 0.8653731894736392,
+  "n": 1656,
+  "per_class": {
+    "benign": {
+      "precision": 0.9417781274586939,
+      "recall": 0.89395070948469,
+      "f1": 0.9172413793103448,
+      "support": 1339
+    },
+    "indeterminate": {
+      "precision": 0.16,
+      "recall": 0.2857142857142857,
+      "f1": 0.20512820512820512,
+      "support": 14
+    },
+    "malignant": {
+      "precision": 0.6138888888888889,
+      "recall": 0.7293729372937293,
+      "f1": 0.6666666666666666,
+      "support": 303
+    }
+  },
+  "confusion_matrix": [
+    [
+      1197,
+      10,
+      132
+    ],
+    [
+      3,
+      4,
+      7
+    ],
+    [
+      71,
+      11,
+      221
+    ]
+  ],
+  "class_names": [
+    "benign",
+    "indeterminate",
+    "malignant"
+  ],
+  "bootstrap_95ci": {
+    "n_resamples": 1000,
+    "overall": {
+      "accuracy": [
+        0.8418,
+        0.875
+      ],
+      "macro_f1": [
+        0.5365,
+        0.6571
+      ],
+      "macro_recall": [
+        0.5522,
+        0.7248
+      ]
+    },
+    "per_class_recall": {
+      "benign": [
+        0.8791,
+        0.9112
+      ],
+      "indeterminate": [
+        0.0587,
+        0.5385
+      ],
+      "malignant": [
+        0.6759,
+        0.7792
+      ]
+    }
+  },
+  "low_support_classes": [
+    "indeterminate"
+  ],
+  "meta": {
+    "run": "joint_effb0_phoneaug_w4",
+    "trained_on": "ham10000+pad_ufes_20",
+    "trained_target": "lesion_type",
+    "evaluated_on": "ham10000",
+    "split": "test",
+    "collapsed_to_triage": true,
+    "cross_domain": true,
+    "arch": "efficientnet_b0"
+  }
+}

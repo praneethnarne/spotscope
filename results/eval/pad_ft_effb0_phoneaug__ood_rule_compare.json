@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "run": "pad_ft_effb0_phoneaug",
+    "split": "test",
+    "gate_top_prob": 0.5,
+    "ood_threshold": 2734.7045324570545,
+    "note": "false-alarm side only; catch rate on non-lesions not measured"
+  },
+  "results": {
+    "pad_ufes_20": {
+      "n": 333,
+      "flagged_original": 12,
+      "flagged_original_rate": 0.036,
+      "flagged_gated": 2,
+      "flagged_gated_rate": 0.006
+    },
+    "ham10000": {
+      "n": 1656,
+      "flagged_original": 242,
+      "flagged_original_rate": 0.1461,
+      "flagged_gated": 41,
+      "flagged_gated_rate": 0.0248
+    }
+  }
+}

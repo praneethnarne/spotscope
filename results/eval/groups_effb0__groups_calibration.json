@@ -1,0 +1,29 @@
+{
+  "run": "groups_effb0",
+  "task": "group",
+  "temperature": 0.9261,
+  "fitted_on": "val",
+  "target_accuracy_on_answered": 0.9,
+  "threshold": 0.99,
+  "threshold_meets_target_on_val": true,
+  "ece": {
+    "before": {
+      "test": 0.051
+    },
+    "after": {
+      "test": 0.0444
+    }
+  },
+  "val": {
+    "coverage": 0.0008389261744966443,
+    "accuracy_on_answered": 1.0,
+    "accuracy_if_always_answering": 0.6115771812080537,
+    "n": 1192
+  },
+  "test": {
+    "coverage": 0.0008620689655172414,
+    "accuracy_on_answered": 0.0,
+    "accuracy_if_always_answering": 0.6103448275862069,
+    "n": 1160
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "macro_f1": 0.41731661725325814,
+  "stage": "full",
+  "epoch": 5,
+  "report": {
+    "accuracy": 0.4732824427480916,
+    "macro_precision": 0.4425159051474841,
+    "macro_recall": 0.4440517836319936,
+    "macro_f1": 0.41731661725325814,
+    "weighted_recall": 0.4732824427480916,
+    "weighted_f1": 0.46555115872592834,
+    "n": 131,
+    "per_class": {
+      "Folliculitis": {
+        "precision": 0.6153846153846154,
+        "recall": 0.7619047619047619,
+        "f1": 0.6808510638297872,
+        "support": 42
+      },
+      "Tinea": {
+        "precision": 0.42857142857142855,
+        "recall": 0.2222222222222222,
+        "f1": 0.29268292682926833,
+        "support": 27
+      },
+      "Impetigo": {
+        "precision": 0.45,
+        "recall": 0.391304347826087,
+        "f1": 0.4186046511627907,
+        "support": 23
+      },
+      "Herpes Simplex": {
+        "precision": 0.19230769230769232,
+        "recall": 0.5,
+        "f1": 0.2777777777777778,
+        "support": 10
+      },
+      "Herpes Zoster": {
+        "precision": 0.5263157894736842,
+        "recall": 0.3448275862068966,
+        "f1": 0.4166666666666667,
+        "support": 29
+      }
+    },
+    "confusion_matrix": [
+      [
+        32,
+        0,
+        4,
+        4,
+        2
+      ],
+      [
+        7,
+        6,
+        4,
+        7,
+        3
+      ],
+      [
+        5,
+        3,
+        9,
+        4,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        5,
+        2
+      ],
+      [
+        7,
+        4,
+        2,
+        6,
+        10
+      ]
+    ],
+    "class_names": [
+      "Folliculitis",
+      "Tinea",
+      "Impetigo",
+      "Herpes Simplex",
+      "Herpes Zoster"
+    ]
+  }
+}

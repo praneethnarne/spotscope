@@ -1,0 +1,388 @@
+{
+  "meta": {
+    "run": "pad_ft_effb0_phoneaug",
+    "collection": "pad_ufes_20",
+    "n_test": 333,
+    "n_val_for_thresholds": 308,
+    "thresholds": {
+      "sharpness_min": 10.8054,
+      "luma_min": 88.8926,
+      "luma_max": 183.8478,
+      "clipped_max": 0.0018
+    },
+    "rule": "p2 sharpness, p1/p99 luma, p99 clipped share on clean val",
+    "intended_for": [
+      "blur",
+      "low_resolution",
+      "dim_light",
+      "over_exposure"
+    ]
+  },
+  "false_rejection_clean_test": 0.0601,
+  "results": {
+    "clean@0": {
+      "flagged": 0.0601,
+      "flagged_by": {
+        "blurry": 0.009,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.015
+      },
+      "accuracy_all": 0.8108,
+      "accuracy_passed": 0.8211,
+      "accuracy_flagged": 0.65,
+      "n_passed": 313
+    },
+    "colour_cast@1": {
+      "flagged": 0.0691,
+      "flagged_by": {
+        "blurry": 0.015,
+        "too_dark": 0.006,
+        "too_bright": 0.03,
+        "clipped": 0.018
+      },
+      "accuracy_all": 0.8138,
+      "accuracy_passed": 0.8258,
+      "accuracy_flagged": 0.6522,
+      "n_passed": 310
+    },
+    "colour_cast@2": {
+      "flagged": 0.0871,
+      "flagged_by": {
+        "blurry": 0.012,
+        "too_dark": 0.015,
+        "too_bright": 0.048,
+        "clipped": 0.021
+      },
+      "accuracy_all": 0.7838,
+      "accuracy_passed": 0.7895,
+      "accuracy_flagged": 0.7241,
+      "n_passed": 304
+    },
+    "colour_cast@3": {
+      "flagged": 0.1081,
+      "flagged_by": {
+        "blurry": 0.018,
+        "too_dark": 0.021,
+        "too_bright": 0.048,
+        "clipped": 0.033
+      },
+      "accuracy_all": 0.7808,
+      "accuracy_passed": 0.7744,
+      "accuracy_flagged": 0.8333,
+      "n_passed": 297
+    },
+    "blur@1": {
+      "flagged": 0.0841,
+      "flagged_by": {
+        "blurry": 0.033,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.015
+      },
+      "accuracy_all": 0.8168,
+      "accuracy_passed": 0.8262,
+      "accuracy_flagged": 0.7143,
+      "n_passed": 305
+    },
+    "blur@2": {
+      "flagged": 0.2222,
+      "flagged_by": {
+        "blurry": 0.1892,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.009
+      },
+      "accuracy_all": 0.8138,
+      "accuracy_passed": 0.8031,
+      "accuracy_flagged": 0.8514,
+      "n_passed": 259
+    },
+    "blur@3": {
+      "flagged": 0.5165,
+      "flagged_by": {
+        "blurry": 0.4925,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.009
+      },
+      "accuracy_all": 0.7508,
+      "accuracy_passed": 0.8012,
+      "accuracy_flagged": 0.7035,
+      "n_passed": 161
+    },
+    "low_resolution@1": {
+      "flagged": 0.0991,
+      "flagged_by": {
+        "blurry": 0.048,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.015
+      },
+      "accuracy_all": 0.8138,
+      "accuracy_passed": 0.8233,
+      "accuracy_flagged": 0.7273,
+      "n_passed": 300
+    },
+    "low_resolution@2": {
+      "flagged": 0.1682,
+      "flagged_by": {
+        "blurry": 0.1291,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.015
+      },
+      "accuracy_all": 0.8108,
+      "accuracy_passed": 0.8195,
+      "accuracy_flagged": 0.7679,
+      "n_passed": 277
+    },
+    "low_resolution@3": {
+      "flagged": 0.3724,
+      "flagged_by": {
+        "blurry": 0.3453,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.009
+      },
+      "accuracy_all": 0.7928,
+      "accuracy_passed": 0.7847,
+      "accuracy_flagged": 0.8065,
+      "n_passed": 209
+    },
+    "jpeg@1": {
+      "flagged": 0.0541,
+      "flagged_by": {
+        "blurry": 0.003,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.015
+      },
+      "accuracy_all": 0.7988,
+      "accuracy_passed": 0.8063,
+      "accuracy_flagged": 0.6667,
+      "n_passed": 315
+    },
+    "jpeg@2": {
+      "flagged": 0.0631,
+      "flagged_by": {
+        "blurry": 0.012,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.015
+      },
+      "accuracy_all": 0.7988,
+      "accuracy_passed": 0.8077,
+      "accuracy_flagged": 0.6667,
+      "n_passed": 312
+    },
+    "jpeg@3": {
+      "flagged": 0.0541,
+      "flagged_by": {
+        "blurry": 0.006,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.012
+      },
+      "accuracy_all": 0.7207,
+      "accuracy_passed": 0.7143,
+      "accuracy_flagged": 0.8333,
+      "n_passed": 315
+    },
+    "dim_light@1": {
+      "flagged": 0.1742,
+      "flagged_by": {
+        "blurry": 0.048,
+        "too_dark": 0.1321,
+        "too_bright": 0.0,
+        "clipped": 0.003
+      },
+      "accuracy_all": 0.8048,
+      "accuracy_passed": 0.8,
+      "accuracy_flagged": 0.8276,
+      "n_passed": 275
+    },
+    "dim_light@2": {
+      "flagged": 0.8498,
+      "flagged_by": {
+        "blurry": 0.1441,
+        "too_dark": 0.8288,
+        "too_bright": 0.0,
+        "clipped": 0.006
+      },
+      "accuracy_all": 0.7477,
+      "accuracy_passed": 0.76,
+      "accuracy_flagged": 0.7456,
+      "n_passed": 50
+    },
+    "dim_light@3": {
+      "flagged": 1.0,
+      "flagged_by": {
+        "blurry": 0.3694,
+        "too_dark": 1.0,
+        "too_bright": 0.0,
+        "clipped": 0.018
+      },
+      "accuracy_all": 0.6997,
+      "accuracy_passed": null,
+      "accuracy_flagged": 0.6997,
+      "n_passed": 0
+    },
+    "over_exposure@1": {
+      "flagged": 0.5556,
+      "flagged_by": {
+        "blurry": 0.003,
+        "too_dark": 0.003,
+        "too_bright": 0.3964,
+        "clipped": 0.4084
+      },
+      "accuracy_all": 0.8198,
+      "accuracy_passed": 0.8311,
+      "accuracy_flagged": 0.8108,
+      "n_passed": 148
+    },
+    "over_exposure@2": {
+      "flagged": 0.9219,
+      "flagged_by": {
+        "blurry": 0.006,
+        "too_dark": 0.0,
+        "too_bright": 0.7988,
+        "clipped": 0.8138
+      },
+      "accuracy_all": 0.7928,
+      "accuracy_passed": 0.7692,
+      "accuracy_flagged": 0.7948,
+      "n_passed": 26
+    },
+    "over_exposure@3": {
+      "flagged": 0.991,
+      "flagged_by": {
+        "blurry": 0.042,
+        "too_dark": 0.0,
+        "too_bright": 0.973,
+        "clipped": 0.976
+      },
+      "accuracy_all": 0.7057,
+      "accuracy_passed": 0.6667,
+      "accuracy_flagged": 0.7061,
+      "n_passed": 3
+    },
+    "sensor_noise@1": {
+      "flagged": 0.048,
+      "flagged_by": {
+        "blurry": 0.0,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.012
+      },
+      "accuracy_all": 0.8138,
+      "accuracy_passed": 0.8233,
+      "accuracy_flagged": 0.625,
+      "n_passed": 317
+    },
+    "sensor_noise@2": {
+      "flagged": 0.039,
+      "flagged_by": {
+        "blurry": 0.0,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.0
+      },
+      "accuracy_all": 0.7568,
+      "accuracy_passed": 0.7625,
+      "accuracy_flagged": 0.6154,
+      "n_passed": 320
+    },
+    "sensor_noise@3": {
+      "flagged": 0.036,
+      "flagged_by": {
+        "blurry": 0.0,
+        "too_dark": 0.009,
+        "too_bright": 0.027,
+        "clipped": 0.0
+      },
+      "accuracy_all": 0.6186,
+      "accuracy_passed": 0.6199,
+      "accuracy_flagged": 0.5833,
+      "n_passed": 321
+    },
+    "rotation@1": {
+      "flagged": 0.0631,
+      "flagged_by": {
+        "blurry": 0.015,
+        "too_dark": 0.009,
+        "too_bright": 0.027,
+        "clipped": 0.015
+      },
+      "accuracy_all": 0.8018,
+      "accuracy_passed": 0.8109,
+      "accuracy_flagged": 0.6667,
+      "n_passed": 312
+    },
+    "rotation@2": {
+      "flagged": 0.0661,
+      "flagged_by": {
+        "blurry": 0.018,
+        "too_dark": 0.009,
+        "too_bright": 0.027,
+        "clipped": 0.015
+      },
+      "accuracy_all": 0.8048,
+      "accuracy_passed": 0.8135,
+      "accuracy_flagged": 0.6818,
+      "n_passed": 311
+    },
+    "rotation@3": {
+      "flagged": 0.0601,
+      "flagged_by": {
+        "blurry": 0.009,
+        "too_dark": 0.009,
+        "too_bright": 0.03,
+        "clipped": 0.015
+      },
+      "accuracy_all": 0.8258,
+      "accuracy_passed": 0.8307,
+      "accuracy_flagged": 0.75,
+      "n_passed": 313
+    },
+    "further_away@1": {
+      "flagged": 0.0661,
+      "flagged_by": {
+        "blurry": 0.009,
+        "too_dark": 0.009,
+        "too_bright": 0.033,
+        "clipped": 0.018
+      },
+      "accuracy_all": 0.8018,
+      "accuracy_passed": 0.8103,
+      "accuracy_flagged": 0.6818,
+      "n_passed": 311
+    },
+    "further_away@2": {
+      "flagged": 0.0631,
+      "flagged_by": {
+        "blurry": 0.009,
+        "too_dark": 0.009,
+        "too_bright": 0.033,
+        "clipped": 0.015
+      },
+      "accuracy_all": 0.7778,
+      "accuracy_passed": 0.7949,
+      "accuracy_flagged": 0.5238,
+      "n_passed": 312
+    },
+    "further_away@3": {
+      "flagged": 0.048,
+      "flagged_by": {
+        "blurry": 0.003,
+        "too_dark": 0.009,
+        "too_bright": 0.027,
+        "clipped": 0.009
+      },
+      "accuracy_all": 0.6517,
+      "accuracy_passed": 0.653,
+      "accuracy_flagged": 0.625,
+      "n_passed": 317
+    }
+  }
+}

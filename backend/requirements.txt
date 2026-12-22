@@ -1,0 +1,23 @@
+# Core
+numpy>=1.26
+pillow>=10.0
+requests>=2.32
+certifi>=2024.2
+scikit-learn==1.7.2  # pinned: StratifiedGroupKFold output changed in 1.8; committed splits were built with 1.7.x
+
+# Deep learning.
+# pip's default wheels are correct for every platform we target:
+#   Linux / Windows with an NVIDIA card -> CUDA build (uses the GPU)
+#   macOS Apple Silicon                 -> MPS build (uses the GPU)
+#   anything else                       -> CPU build (works, slowly)
+# train.py picks the device at runtime, so nothing here needs changing.
+torch>=2.2
+torchvision>=0.17
+
+# Testing
+pytest>=8.0
+
+# Figures and phone export
+matplotlib>=3.8
+onnx>=1.16
+onnxruntime>=1.18

@@ -1,0 +1,25 @@
+{
+  "run": "ham_effb0_colab",
+  "fitted_on_train_of": [
+    "ham10000"
+  ],
+  "keep_target": 0.95,
+  "threshold": 3496.7680224520514,
+  "feature_dim": 1280,
+  "class_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "val_rejected": 0.050511124473842456,
+  "test_rejected": {
+    "ham10000": 0.043478260869565216,
+    "pad_ufes_20": 0.5315315315315315
+  },
+  "not_measured": "share of scars, rashes or non-skin photos caught -- needs a labelled set of non-lesion images"
+}

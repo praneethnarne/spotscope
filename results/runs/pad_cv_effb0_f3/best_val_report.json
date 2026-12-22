@@ -1,0 +1,156 @@
+{
+  "macro_f1": 0.5789311406384564,
+  "stage": "full",
+  "epoch": 7,
+  "report": {
+    "accuracy": 0.6786885245901639,
+    "macro_precision": 0.5561942551712373,
+    "macro_recall": 0.6239524323479543,
+    "macro_f1": 0.5789311406384564,
+    "weighted_recall": 0.6786885245901639,
+    "weighted_f1": 0.6903955542800191,
+    "n": 305,
+    "per_class": {
+      "nevus": {
+        "precision": 0.6470588235294118,
+        "recall": 0.7857142857142857,
+        "f1": 0.7096774193548386,
+        "support": 28
+      },
+      "benign_keratosis": {
+        "precision": 0.6486486486486487,
+        "recall": 0.7741935483870968,
+        "f1": 0.7058823529411764,
+        "support": 31
+      },
+      "actinic_keratosis": {
+        "precision": 0.7934782608695652,
+        "recall": 0.7227722772277227,
+        "f1": 0.7564766839378239,
+        "support": 101
+      },
+      "basal_cell_carcinoma": {
+        "precision": 0.797979797979798,
+        "recall": 0.6810344827586207,
+        "f1": 0.7348837209302326,
+        "support": 116
+      },
+      "squamous_cell_carcinoma": {
+        "precision": 0.2,
+        "recall": 0.28,
+        "f1": 0.23333333333333334,
+        "support": 25
+      },
+      "melanoma": {
+        "precision": 0.25,
+        "recall": 0.5,
+        "f1": 0.3333333333333333,
+        "support": 4
+      },
+      "vascular": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      },
+      "dermatofibroma": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support": 0
+      }
+    },
+    "confusion_matrix": [
+      [
+        22,
+        3,
+        0,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        5,
+        24,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        6,
+        73,
+        9,
+        10,
+        1,
+        0,
+        0
+      ],
+      [
+        4,
+        3,
+        11,
+        79,
+        17,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        8,
+        9,
+        7,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "class_names": [
+      "nevus",
+      "benign_keratosis",
+      "actinic_keratosis",
+      "basal_cell_carcinoma",
+      "squamous_cell_carcinoma",
+      "melanoma",
+      "vascular",
+      "dermatofibroma"
+    ]
+  }
+}
